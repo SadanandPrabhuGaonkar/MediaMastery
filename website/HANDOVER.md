@@ -104,12 +104,20 @@ A first backup from handover day exists (11 Dec 2026).
 - **Mail out (Resend):** `resend._domainkey` (TXT), `send` and `rsend` (CNAME). Leave them.
 - **Website:** at go-live, point the domain to Vercel (Vercel → Project → Domains shows the exact A / CNAME records). Today the domain still shows Hostinger's default page.
 
-### Go-live checklist
-1. Connect `mediamastery.in` and `www` in Vercel, update DNS in Hostinger.
-2. Remove `noindex` in `website/app/layout.tsx`, push.
-3. Send a test enquiry from the contact form: it must arrive at hello@ and appear in Strapi → Enquiry.
-4. Test on real phones: contact form, videos, intro, page transitions.
-5. Confirm the web licence for the Agency font.
+### Go-live checklist (switching mediamastery.in to the new site)
+About 15 minutes of work, then 5 to 60 minutes for DNS to update. Nothing breaks in between: the Hostinger page simply gives way to the new site.
+1. **Vercel** → project `media-mastery` → Settings → Domains: add `mediamastery.in` and `www.mediamastery.in` (www redirects to the root). Vercel shows the exact records.
+2. **Hostinger** → Domains → mediamastery.in → DNS records:
+   - `A @`: swap Hostinger's address for the one Vercel shows.
+   - `CNAME www`: swap Hostinger's CDN target for the one Vercel shows.
+   - Keep everything else untouched: `MX 1 smtp.google.com`, `resend._domainkey` (TXT), `send` and `rsend` (CNAME).
+3. Wait for Vercel to show **Valid Configuration**. HTTPS is set up automatically.
+4. Remove `noindex` in `website/app/layout.tsx` and push. Email links switch to the domain on their own (`VERCEL_PROJECT_PRODUCTION_URL`).
+5. Send a test enquiry: both emails must arrive at hello@ and the entry must appear in Strapi → Enquiry.
+6. Test on real phones: contact form, videos, intro, page transitions.
+7. Confirm the web licence for the Agency font.
+
+To undo: put the old `A @` and `CNAME www` values back in Hostinger.
 
 ### Known limits
 - Free Render: the admin wakes slowly after a quiet spell. Upgrading the Render service to Starter ($7/month) removes this.
