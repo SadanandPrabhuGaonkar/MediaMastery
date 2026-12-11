@@ -1,0 +1,21 @@
+{
+    "collectionName": "components_parts_contact_form_fields",
+    "info": {
+        "displayName": "Contact Form Fields"
+    },
+    "options": {},
+    "attributes": {
+        "name": {
+            "type": "string"
+        },
+        "brand": {
+            "type": "string"
+        },
+        "email": {
+            "type": "string"
+        },
+        "message": {
+            "type": "string"
+        }
+    }
+}

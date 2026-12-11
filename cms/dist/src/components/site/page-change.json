@@ -1,0 +1,15 @@
+{
+    "collectionName": "components_site_page_change",
+    "info": {
+        "displayName": "Page Change"
+    },
+    "options": {},
+    "attributes": {
+        "path": {
+            "type": "string"
+        },
+        "lines": {
+            "type": "text"
+        }
+    }
+}

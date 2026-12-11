@@ -1,0 +1,23 @@
+{
+    "collectionName": "components_blocks_featured_work",
+    "info": {
+        "displayName": "Featured Work"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "text"
+        },
+        "linkLabel": {
+            "type": "string"
+        },
+        "linkHref": {
+            "type": "string"
+        },
+        "works": {
+            "type": "relation",
+            "relation": "oneToMany",
+            "target": "api::work.work"
+        }
+    }
+}

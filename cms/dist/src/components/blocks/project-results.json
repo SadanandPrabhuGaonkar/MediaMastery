@@ -1,0 +1,23 @@
+{
+    "collectionName": "components_blocks_project_results",
+    "info": {
+        "displayName": "Project Results"
+    },
+    "options": {},
+    "attributes": {
+        "anchor": {
+            "type": "string"
+        },
+        "title": {
+            "type": "string"
+        },
+        "lead": {
+            "type": "string"
+        },
+        "figures": {
+            "type": "relation",
+            "relation": "oneToMany",
+            "target": "api::figure.figure"
+        }
+    }
+}

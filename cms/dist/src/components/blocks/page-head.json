@@ -1,0 +1,15 @@
+{
+    "collectionName": "components_blocks_page_head",
+    "info": {
+        "displayName": "Page Head"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string"
+        },
+        "lead": {
+            "type": "string"
+        }
+    }
+}

@@ -1,0 +1,43 @@
+{
+    "kind": "collectionType",
+    "collectionName": "services",
+    "info": {
+        "singularName": "service",
+        "pluralName": "services",
+        "displayName": "Service"
+    },
+    "options": {
+        "draftAndPublish": false
+    },
+    "attributes": {
+        "name": {
+            "type": "string"
+        },
+        "line": {
+            "type": "string"
+        },
+        "image": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images"
+            ]
+        },
+        "imageAlt": {
+            "type": "string"
+        },
+        "video": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "videos"
+            ]
+        },
+        "videoAlt": {
+            "type": "string"
+        },
+        "includes": {
+            "type": "text"
+        }
+    }
+}

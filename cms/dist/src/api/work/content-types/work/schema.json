@@ -1,0 +1,45 @@
+{
+    "kind": "collectionType",
+    "collectionName": "works",
+    "info": {
+        "singularName": "work",
+        "pluralName": "works",
+        "displayName": "Work"
+    },
+    "options": {
+        "draftAndPublish": false
+    },
+    "attributes": {
+        "title": {
+            "type": "string"
+        },
+        "text": {
+            "type": "string"
+        },
+        "sector": {
+            "type": "string"
+        },
+        "image": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images"
+            ]
+        },
+        "imageAlt": {
+            "type": "string"
+        },
+        "href": {
+            "type": "string"
+        },
+        "services": {
+            "type": "relation",
+            "relation": "oneToMany",
+            "target": "api::service.service"
+        },
+        "hideTags": {
+            "type": "boolean",
+            "default": false
+        }
+    }
+}

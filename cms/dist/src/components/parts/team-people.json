@@ -1,0 +1,25 @@
+{
+    "collectionName": "components_parts_team_people",
+    "info": {
+        "displayName": "Team People"
+    },
+    "options": {},
+    "attributes": {
+        "name": {
+            "type": "string"
+        },
+        "role": {
+            "type": "string"
+        },
+        "image": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images"
+            ]
+        },
+        "imageAlt": {
+            "type": "string"
+        }
+    }
+}

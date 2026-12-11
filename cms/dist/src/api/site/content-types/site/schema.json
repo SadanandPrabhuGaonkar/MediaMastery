@@ -1,0 +1,67 @@
+{
+    "kind": "singleType",
+    "collectionName": "sites",
+    "info": {
+        "singularName": "site",
+        "pluralName": "sites",
+        "displayName": "Site settings"
+    },
+    "options": {
+        "draftAndPublish": false
+    },
+    "attributes": {
+        "nav": {
+            "type": "component",
+            "component": "site.nav",
+            "repeatable": false
+        },
+        "footer": {
+            "type": "component",
+            "component": "site.footer",
+            "repeatable": false
+        },
+        "brand": {
+            "type": "component",
+            "component": "site.brand",
+            "repeatable": false
+        },
+        "skipLink": {
+            "type": "string"
+        },
+        "defaultSeo": {
+            "type": "component",
+            "component": "site.default-seo",
+            "repeatable": false
+        },
+        "intro": {
+            "type": "component",
+            "component": "site.intro",
+            "repeatable": false
+        },
+        "watcher": {
+            "type": "component",
+            "component": "site.watcher",
+            "repeatable": false
+        },
+        "phoneField": {
+            "type": "component",
+            "component": "site.phone-field",
+            "repeatable": false
+        },
+        "gallery": {
+            "type": "component",
+            "component": "site.gallery",
+            "repeatable": false
+        },
+        "pageChange": {
+            "type": "component",
+            "component": "site.page-change",
+            "repeatable": true
+        },
+        "whatsapp": {
+            "type": "component",
+            "component": "site.whatsapp",
+            "repeatable": false
+        }
+    }
+}

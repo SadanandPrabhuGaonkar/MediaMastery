@@ -1,0 +1,21 @@
+{
+    "collectionName": "components_parts_contact_ways_ways",
+    "info": {
+        "displayName": "Contact Ways Ways"
+    },
+    "options": {},
+    "attributes": {
+        "label": {
+            "type": "string"
+        },
+        "value": {
+            "type": "string"
+        },
+        "href": {
+            "type": "text"
+        },
+        "note": {
+            "type": "string"
+        }
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "collectionName": "components_blocks_project_head",
+    "info": {
+        "displayName": "Project Head"
+    },
+    "options": {},
+    "attributes": {
+        "breadcrumb": {
+            "type": "component",
+            "component": "parts.project-head-breadcrumb",
+            "repeatable": true
+        },
+        "title": {
+            "type": "string"
+        },
+        "logo": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images"
+            ]
+        },
+        "logoAlt": {
+            "type": "string"
+        }
+    }
+}

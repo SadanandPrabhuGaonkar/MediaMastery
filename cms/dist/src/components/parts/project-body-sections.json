@@ -1,0 +1,15 @@
+{
+    "collectionName": "components_parts_project_body_sections",
+    "info": {
+        "displayName": "Project Body Sections"
+    },
+    "options": {},
+    "attributes": {
+        "anchor": {
+            "type": "string"
+        },
+        "label": {
+            "type": "string"
+        }
+    }
+}

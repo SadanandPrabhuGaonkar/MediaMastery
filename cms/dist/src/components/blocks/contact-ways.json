@@ -1,0 +1,33 @@
+{
+    "collectionName": "components_blocks_contact_ways",
+    "info": {
+        "displayName": "Contact Ways"
+    },
+    "options": {},
+    "attributes": {
+        "label": {
+            "type": "string"
+        },
+        "icon": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images"
+            ]
+        },
+        "iconAlt": {
+            "type": "string"
+        },
+        "ways": {
+            "type": "component",
+            "component": "parts.contact-ways-ways",
+            "repeatable": true
+        },
+        "mapLat": {
+            "type": "float"
+        },
+        "mapLng": {
+            "type": "float"
+        }
+    }
+}

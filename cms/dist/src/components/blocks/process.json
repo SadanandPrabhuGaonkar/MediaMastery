@@ -1,0 +1,17 @@
+{
+    "collectionName": "components_blocks_process",
+    "info": {
+        "displayName": "Process"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "text"
+        },
+        "steps": {
+            "type": "component",
+            "component": "parts.process-steps",
+            "repeatable": true
+        }
+    }
+}

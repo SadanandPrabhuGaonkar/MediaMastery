@@ -1,0 +1,18 @@
+{
+    "collectionName": "components_site_footer_social",
+    "info": {
+        "displayName": "Footer Social"
+    },
+    "options": {},
+    "attributes": {
+        "icon": {
+            "type": "string"
+        },
+        "name": {
+            "type": "string"
+        },
+        "href": {
+            "type": "string"
+        }
+    }
+}

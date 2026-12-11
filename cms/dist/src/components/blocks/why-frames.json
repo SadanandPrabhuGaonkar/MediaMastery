@@ -1,0 +1,17 @@
+{
+    "collectionName": "components_blocks_why_frames",
+    "info": {
+        "displayName": "Why Frames"
+    },
+    "options": {},
+    "attributes": {
+        "label": {
+            "type": "string"
+        },
+        "frames": {
+            "type": "component",
+            "component": "parts.why-frames-frames",
+            "repeatable": true
+        }
+    }
+}

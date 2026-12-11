@@ -1,0 +1,23 @@
+{
+    "collectionName": "components_blocks_service_menu",
+    "info": {
+        "displayName": "Service Menu"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "text"
+        },
+        "services": {
+            "type": "relation",
+            "relation": "oneToMany",
+            "target": "api::service.service"
+        },
+        "emptyText": {
+            "type": "string"
+        },
+        "sendLabel": {
+            "type": "string"
+        }
+    }
+}

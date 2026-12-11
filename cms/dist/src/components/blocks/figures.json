@@ -1,0 +1,17 @@
+{
+    "collectionName": "components_blocks_figures",
+    "info": {
+        "displayName": "Figures"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "text"
+        },
+        "figures": {
+            "type": "relation",
+            "relation": "oneToMany",
+            "target": "api::figure.figure"
+        }
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "collectionName": "components_parts_process_steps",
+    "info": {
+        "displayName": "Process Steps"
+    },
+    "options": {},
+    "attributes": {
+        "name": {
+            "type": "string"
+        },
+        "line": {
+            "type": "string"
+        },
+        "image": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images"
+            ]
+        },
+        "imageAlt": {
+            "type": "string"
+        }
+    }
+}

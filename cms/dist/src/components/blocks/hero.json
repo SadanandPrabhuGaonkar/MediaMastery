@@ -1,0 +1,58 @@
+{
+    "collectionName": "components_blocks_hero",
+    "info": {
+        "displayName": "Hero"
+    },
+    "options": {},
+    "attributes": {
+        "image": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images"
+            ]
+        },
+        "imageAlt": {
+            "type": "string"
+        },
+        "video": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "videos"
+            ]
+        },
+        "videoAlt": {
+            "type": "string"
+        },
+        "titleLines": {
+            "type": "text"
+        },
+        "accentFrom": {
+            "type": "integer"
+        },
+        "lead": {
+            "type": "string"
+        },
+        "previousLabel": {
+            "type": "string"
+        },
+        "nextLabel": {
+            "type": "string"
+        },
+        "previousCaseLabel": {
+            "type": "string"
+        },
+        "nextCaseLabel": {
+            "type": "string"
+        },
+        "cardLabelSuffix": {
+            "type": "string"
+        },
+        "works": {
+            "type": "relation",
+            "relation": "oneToMany",
+            "target": "api::work.work"
+        }
+    }
+}

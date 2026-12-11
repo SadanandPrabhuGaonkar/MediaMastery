@@ -1,0 +1,26 @@
+{
+    "collectionName": "components_blocks_campaign",
+    "info": {
+        "displayName": "Campaign"
+    },
+    "options": {},
+    "attributes": {
+        "tag": {
+            "type": "string"
+        },
+        "title": {
+            "type": "text"
+        },
+        "body": {
+            "type": "text"
+        },
+        "railLabel": {
+            "type": "string"
+        },
+        "items": {
+            "type": "component",
+            "component": "parts.campaign-items",
+            "repeatable": true
+        }
+    }
+}

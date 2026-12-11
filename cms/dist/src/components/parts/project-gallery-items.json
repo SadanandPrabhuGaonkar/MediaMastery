@@ -1,0 +1,35 @@
+{
+    "collectionName": "components_parts_project_gallery_items",
+    "info": {
+        "displayName": "Project Gallery Items"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "string"
+        },
+        "image": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images"
+            ]
+        },
+        "imageAlt": {
+            "type": "string"
+        },
+        "video": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "videos"
+            ]
+        },
+        "videoAlt": {
+            "type": "string"
+        },
+        "href": {
+            "type": "string"
+        }
+    }
+}

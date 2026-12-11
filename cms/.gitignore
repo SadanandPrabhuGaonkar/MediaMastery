@@ -1,5 +1,5 @@
 node_modules/
-dist/
+# dist/ is committed: the admin is built here, not on Render
 build/
 .cache/
 .tmp/

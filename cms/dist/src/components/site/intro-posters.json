@@ -1,0 +1,18 @@
+{
+    "collectionName": "components_site_intro_posters",
+    "info": {
+        "displayName": "Intro Posters"
+    },
+    "options": {},
+    "attributes": {
+        "theme": {
+            "type": "string"
+        },
+        "set": {
+            "type": "string"
+        },
+        "lines": {
+            "type": "text"
+        }
+    }
+}

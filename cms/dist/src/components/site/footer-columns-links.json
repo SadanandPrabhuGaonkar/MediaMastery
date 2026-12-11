@@ -1,0 +1,15 @@
+{
+    "collectionName": "components_site_footer_columns_links",
+    "info": {
+        "displayName": "Footer Columns Links"
+    },
+    "options": {},
+    "attributes": {
+        "href": {
+            "type": "string"
+        },
+        "label": {
+            "type": "string"
+        }
+    }
+}

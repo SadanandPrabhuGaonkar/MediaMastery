@@ -1,0 +1,15 @@
+{
+    "collectionName": "components_parts_not_found_exits",
+    "info": {
+        "displayName": "Not Found Exits"
+    },
+    "options": {},
+    "attributes": {
+        "href": {
+            "type": "string"
+        },
+        "label": {
+            "type": "string"
+        }
+    }
+}

@@ -1,0 +1,65 @@
+{
+    "kind": "collectionType",
+    "collectionName": "pages",
+    "info": {
+        "singularName": "page",
+        "pluralName": "pages",
+        "displayName": "Page"
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "attributes": {
+        "slug": {
+            "type": "string",
+            "required": true,
+            "unique": true
+        },
+        "seoTitle": {
+            "type": "string"
+        },
+        "noindex": {
+            "type": "boolean"
+        },
+        "blocks": {
+            "type": "dynamiczone",
+            "components": [
+                "blocks.page-head",
+                "blocks.contact-form",
+                "blocks.contact-ways",
+                "blocks.hero",
+                "blocks.figures",
+                "blocks.services",
+                "blocks.featured-work",
+                "blocks.partners",
+                "blocks.cta",
+                "blocks.not-found",
+                "blocks.legal",
+                "blocks.thank-you",
+                "blocks.project-head",
+                "blocks.project-hero",
+                "blocks.project-body",
+                "blocks.campaign",
+                "blocks.similar-work",
+                "blocks.next-project",
+                "blocks.why-frames",
+                "blocks.manifesto",
+                "blocks.process",
+                "blocks.team",
+                "blocks.work-list",
+                "blocks.service-menu",
+                "blocks.showreel",
+                "blocks.testimonials",
+                "blocks.poster-pull"
+            ]
+        },
+        "projectSections": {
+            "type": "dynamiczone",
+            "components": [
+                "blocks.project-overview",
+                "blocks.project-gallery",
+                "blocks.project-results"
+            ]
+        }
+    }
+}

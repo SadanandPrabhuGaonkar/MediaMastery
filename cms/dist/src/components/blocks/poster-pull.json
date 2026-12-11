@@ -1,0 +1,34 @@
+{
+    "collectionName": "components_blocks_poster_pulls",
+    "info": {
+        "displayName": "Pull-off posters"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "text"
+        },
+        "lead": {
+            "type": "string"
+        },
+        "restoreLabel": {
+            "type": "string"
+        },
+        "pullLabel": {
+            "type": "string"
+        },
+        "posters": {
+            "type": "component",
+            "component": "parts.not-found-posters",
+            "repeatable": true
+        },
+        "links": {
+            "type": "component",
+            "component": "parts.not-found-links",
+            "repeatable": true
+        },
+        "revealTitle": {
+            "type": "string"
+        }
+    }
+}

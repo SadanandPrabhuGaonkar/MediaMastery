@@ -1,0 +1,17 @@
+{
+    "collectionName": "components_blocks_similar_work",
+    "info": {
+        "displayName": "Similar Work"
+    },
+    "options": {},
+    "attributes": {
+        "title": {
+            "type": "text"
+        },
+        "logos": {
+            "type": "relation",
+            "relation": "oneToMany",
+            "target": "api::logo.logo"
+        }
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "collectionName": "components_blocks_contact_form",
+    "info": {
+        "displayName": "Contact Form"
+    },
+    "options": {},
+    "attributes": {
+        "services": {
+            "type": "relation",
+            "relation": "oneToMany",
+            "target": "api::service.service"
+        },
+        "legend": {
+            "type": "string"
+        },
+        "fields": {
+            "type": "component",
+            "component": "parts.contact-form-fields",
+            "repeatable": false
+        },
+        "errors": {
+            "type": "component",
+            "component": "parts.contact-form-errors",
+            "repeatable": false
+        },
+        "requiredNote": {
+            "type": "string"
+        },
+        "submitLabel": {
+            "type": "string"
+        },
+        "preview": {
+            "type": "component",
+            "component": "parts.contact-form-preview",
+            "repeatable": false
+        }
+    }
+}
