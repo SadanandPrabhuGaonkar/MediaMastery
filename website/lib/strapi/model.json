@@ -1,0 +1,1265 @@
+{
+  "components": {
+    "blocks.page-head": {
+      "fields": {
+        "title": {
+          "k": "string"
+        },
+        "lead": {
+          "k": "string"
+        }
+      }
+    },
+    "parts.contact-form-fields": {
+      "fields": {
+        "name": {
+          "k": "string"
+        },
+        "brand": {
+          "k": "string"
+        },
+        "email": {
+          "k": "string"
+        },
+        "message": {
+          "k": "string"
+        }
+      }
+    },
+    "parts.contact-form-errors": {
+      "fields": {
+        "name": {
+          "k": "string"
+        },
+        "brand": {
+          "k": "string"
+        },
+        "email": {
+          "k": "string"
+        },
+        "phone": {
+          "k": "string"
+        },
+        "send": {
+          "k": "string"
+        }
+      }
+    },
+    "parts.contact-form-preview": {
+      "fields": {
+        "opening": {
+          "k": "string"
+        },
+        "fallbackBrand": {
+          "k": "string"
+        },
+        "closing": {
+          "k": "string"
+        },
+        "emptyServices": {
+          "k": "string"
+        }
+      }
+    },
+    "blocks.contact-form": {
+      "fields": {
+        "services": {
+          "k": "relation",
+          "to": "service"
+        },
+        "legend": {
+          "k": "string"
+        },
+        "fields": {
+          "k": "one",
+          "uid": "parts.contact-form-fields"
+        },
+        "errors": {
+          "k": "one",
+          "uid": "parts.contact-form-errors"
+        },
+        "requiredNote": {
+          "k": "string"
+        },
+        "submitLabel": {
+          "k": "string"
+        },
+        "preview": {
+          "k": "one",
+          "uid": "parts.contact-form-preview"
+        }
+      }
+    },
+    "parts.contact-ways-ways": {
+      "fields": {
+        "label": {
+          "k": "string"
+        },
+        "value": {
+          "k": "string"
+        },
+        "href": {
+          "k": "text"
+        },
+        "note": {
+          "k": "string",
+          "optional": true
+        }
+      }
+    },
+    "blocks.contact-ways": {
+      "fields": {
+        "label": {
+          "k": "string"
+        },
+        "icon": {
+          "k": "media"
+        },
+        "ways": {
+          "k": "list",
+          "uid": "parts.contact-ways-ways"
+        },
+        "mapLat": {
+          "k": "float",
+          "optional": true
+        },
+        "mapLng": {
+          "k": "float",
+          "optional": true
+        }
+      }
+    },
+    "blocks.hero": {
+      "fields": {
+        "image": {
+          "k": "media"
+        },
+        "video": {
+          "k": "media",
+          "optional": true
+        },
+        "titleLines": {
+          "k": "lines"
+        },
+        "accentFrom": {
+          "k": "integer"
+        },
+        "lead": {
+          "k": "string"
+        },
+        "previousLabel": {
+          "k": "string"
+        },
+        "nextLabel": {
+          "k": "string"
+        },
+        "previousCaseLabel": {
+          "k": "string"
+        },
+        "nextCaseLabel": {
+          "k": "string"
+        },
+        "cardLabelSuffix": {
+          "k": "string"
+        },
+        "works": {
+          "k": "relation",
+          "to": "work"
+        }
+      }
+    },
+    "blocks.figures": {
+      "fields": {
+        "title": {
+          "k": "title"
+        },
+        "figures": {
+          "k": "relation",
+          "to": "figure"
+        }
+      }
+    },
+    "blocks.services": {
+      "fields": {
+        "anchor": {
+          "k": "string"
+        },
+        "title": {
+          "k": "title"
+        },
+        "services": {
+          "k": "relation",
+          "to": "service"
+        },
+        "linkLabel": {
+          "k": "string",
+          "optional": true
+        },
+        "linkHref": {
+          "k": "string",
+          "optional": true
+        }
+      }
+    },
+    "blocks.featured-work": {
+      "fields": {
+        "title": {
+          "k": "title"
+        },
+        "linkLabel": {
+          "k": "string"
+        },
+        "linkHref": {
+          "k": "string"
+        },
+        "works": {
+          "k": "relation",
+          "to": "work"
+        }
+      }
+    },
+    "blocks.partners": {
+      "fields": {
+        "title": {
+          "k": "title"
+        },
+        "logos": {
+          "k": "relation",
+          "to": "logo"
+        }
+      }
+    },
+    "blocks.cta": {
+      "fields": {
+        "lines": {
+          "k": "lines"
+        },
+        "inputPlaceholder": {
+          "k": "string"
+        },
+        "inputLabel": {
+          "k": "string"
+        },
+        "noteEmpty": {
+          "k": "string"
+        },
+        "noteFilled": {
+          "k": "string"
+        },
+        "buttonLabel": {
+          "k": "string"
+        }
+      }
+    },
+    "parts.not-found-links": {
+      "fields": {
+        "label": {
+          "k": "string"
+        },
+        "href": {
+          "k": "string"
+        }
+      }
+    },
+    "parts.not-found-posters": {
+      "fields": {
+        "paper": {
+          "k": "string"
+        },
+        "lines": {
+          "k": "lines"
+        },
+        "foot": {
+          "k": "string"
+        }
+      }
+    },
+    "parts.not-found-exits": {
+      "fields": {
+        "href": {
+          "k": "string"
+        },
+        "label": {
+          "k": "string"
+        }
+      }
+    },
+    "blocks.not-found": {
+      "fields": {
+        "title": {
+          "k": "title"
+        },
+        "lead": {
+          "k": "string"
+        },
+        "links": {
+          "k": "list",
+          "uid": "parts.not-found-links"
+        },
+        "bareTitle": {
+          "k": "string"
+        },
+        "restoreLabel": {
+          "k": "string"
+        },
+        "pullLabel": {
+          "k": "string"
+        },
+        "icon": {
+          "k": "media"
+        },
+        "posters": {
+          "k": "list",
+          "uid": "parts.not-found-posters"
+        },
+        "exits": {
+          "k": "list",
+          "uid": "parts.not-found-exits"
+        }
+      }
+    },
+    "parts.legal-sections-body": {
+      "fields": {
+        "text": {
+          "k": "text",
+          "optional": true
+        },
+        "list": {
+          "k": "lines",
+          "optional": true
+        }
+      }
+    },
+    "parts.legal-sections": {
+      "fields": {
+        "heading": {
+          "k": "string"
+        },
+        "body": {
+          "k": "list",
+          "uid": "parts.legal-sections-body"
+        }
+      }
+    },
+    "blocks.legal": {
+      "fields": {
+        "title": {
+          "k": "string"
+        },
+        "homeLabel": {
+          "k": "string"
+        },
+        "sections": {
+          "k": "list",
+          "uid": "parts.legal-sections"
+        },
+        "note": {
+          "k": "string"
+        }
+      }
+    },
+    "parts.thank-you-links": {
+      "fields": {
+        "label": {
+          "k": "string"
+        },
+        "href": {
+          "k": "string"
+        }
+      }
+    },
+    "blocks.thank-you": {
+      "fields": {
+        "title": {
+          "k": "title"
+        },
+        "lead": {
+          "k": "string"
+        },
+        "links": {
+          "k": "list",
+          "uid": "parts.thank-you-links"
+        },
+        "fallbackBrand": {
+          "k": "string"
+        },
+        "onWall": {
+          "k": "string"
+        },
+        "stamp": {
+          "k": "string"
+        }
+      }
+    },
+    "parts.project-head-breadcrumb": {
+      "fields": {
+        "label": {
+          "k": "string"
+        },
+        "href": {
+          "k": "string"
+        }
+      }
+    },
+    "blocks.project-head": {
+      "fields": {
+        "breadcrumb": {
+          "k": "list",
+          "uid": "parts.project-head-breadcrumb"
+        },
+        "title": {
+          "k": "string"
+        },
+        "logo": {
+          "k": "media",
+          "optional": true
+        }
+      }
+    },
+    "blocks.project-hero": {
+      "fields": {
+        "image": {
+          "k": "media"
+        },
+        "parallax": {
+          "k": "string"
+        }
+      }
+    },
+    "parts.project-body-sections": {
+      "fields": {
+        "anchor": {
+          "k": "string"
+        },
+        "label": {
+          "k": "string"
+        }
+      }
+    },
+    "blocks.project-body": {
+      "fields": {
+        "navLabel": {
+          "k": "string"
+        },
+        "name": {
+          "k": "string"
+        },
+        "sector": {
+          "k": "string"
+        },
+        "logo": {
+          "k": "media"
+        },
+        "ctaLabel": {
+          "k": "string"
+        },
+        "ctaHref": {
+          "k": "string"
+        },
+        "sections": {
+          "k": "list",
+          "uid": "parts.project-body-sections"
+        }
+      }
+    },
+    "blocks.project-overview": {
+      "fields": {
+        "anchor": {
+          "k": "string"
+        },
+        "title": {
+          "k": "string"
+        },
+        "scope": {
+          "k": "lines"
+        }
+      }
+    },
+    "parts.project-gallery-items": {
+      "fields": {
+        "title": {
+          "k": "string"
+        },
+        "image": {
+          "k": "media"
+        },
+        "video": {
+          "k": "media",
+          "optional": true
+        },
+        "href": {
+          "k": "string",
+          "optional": true
+        }
+      }
+    },
+    "blocks.project-gallery": {
+      "fields": {
+        "anchor": {
+          "k": "string"
+        },
+        "title": {
+          "k": "string"
+        },
+        "lead": {
+          "k": "string"
+        },
+        "body": {
+          "k": "text"
+        },
+        "bodyLang": {
+          "k": "string"
+        },
+        "layout": {
+          "k": "string"
+        },
+        "shape": {
+          "k": "string"
+        },
+        "label": {
+          "k": "string"
+        },
+        "items": {
+          "k": "list",
+          "uid": "parts.project-gallery-items"
+        }
+      }
+    },
+    "blocks.project-results": {
+      "fields": {
+        "anchor": {
+          "k": "string"
+        },
+        "title": {
+          "k": "string"
+        },
+        "lead": {
+          "k": "string"
+        },
+        "figures": {
+          "k": "relation",
+          "to": "figure"
+        }
+      }
+    },
+    "parts.campaign-items": {
+      "fields": {
+        "title": {
+          "k": "string"
+        },
+        "image": {
+          "k": "media"
+        }
+      }
+    },
+    "blocks.campaign": {
+      "fields": {
+        "tag": {
+          "k": "string"
+        },
+        "title": {
+          "k": "title"
+        },
+        "body": {
+          "k": "text"
+        },
+        "railLabel": {
+          "k": "string"
+        },
+        "items": {
+          "k": "list",
+          "uid": "parts.campaign-items"
+        }
+      }
+    },
+    "blocks.similar-work": {
+      "fields": {
+        "title": {
+          "k": "title"
+        },
+        "logos": {
+          "k": "relation",
+          "to": "logo"
+        }
+      }
+    },
+    "blocks.next-project": {
+      "fields": {
+        "eyebrow": {
+          "k": "string"
+        },
+        "title": {
+          "k": "string"
+        },
+        "href": {
+          "k": "string"
+        },
+        "image": {
+          "k": "media"
+        },
+        "parallax": {
+          "k": "string"
+        }
+      }
+    },
+    "parts.why-frames-frames": {
+      "fields": {
+        "image": {
+          "k": "media"
+        },
+        "parallax": {
+          "k": "string"
+        },
+        "drift": {
+          "k": "integer"
+        },
+        "order": {
+          "k": "integer"
+        }
+      }
+    },
+    "blocks.why-frames": {
+      "fields": {
+        "label": {
+          "k": "string"
+        },
+        "frames": {
+          "k": "list",
+          "uid": "parts.why-frames-frames"
+        }
+      }
+    },
+    "blocks.manifesto": {
+      "fields": {
+        "text": {
+          "k": "text"
+        }
+      }
+    },
+    "parts.process-steps": {
+      "fields": {
+        "name": {
+          "k": "string"
+        },
+        "line": {
+          "k": "string"
+        },
+        "image": {
+          "k": "media"
+        }
+      }
+    },
+    "blocks.process": {
+      "fields": {
+        "title": {
+          "k": "title"
+        },
+        "steps": {
+          "k": "list",
+          "uid": "parts.process-steps"
+        }
+      }
+    },
+    "parts.team-people": {
+      "fields": {
+        "name": {
+          "k": "string"
+        },
+        "role": {
+          "k": "string"
+        },
+        "image": {
+          "k": "media"
+        }
+      }
+    },
+    "blocks.team": {
+      "fields": {
+        "title": {
+          "k": "title"
+        },
+        "people": {
+          "k": "list",
+          "uid": "parts.team-people"
+        }
+      }
+    },
+    "blocks.work-list": {
+      "fields": {
+        "works": {
+          "k": "relation",
+          "to": "work"
+        },
+        "allLabel": {
+          "k": "string"
+        },
+        "sectorLabel": {
+          "k": "string"
+        },
+        "emptyText": {
+          "k": "string"
+        },
+        "resetLabel": {
+          "k": "string"
+        },
+        "searchPlaceholder": {
+          "k": "string"
+        },
+        "searchLabel": {
+          "k": "string"
+        }
+      }
+    },
+    "site.nav-links": {
+      "fields": {
+        "href": {
+          "k": "string"
+        },
+        "label": {
+          "k": "string"
+        }
+      }
+    },
+    "site.nav": {
+      "fields": {
+        "homeLabel": {
+          "k": "string"
+        },
+        "mainLabel": {
+          "k": "string"
+        },
+        "openLabel": {
+          "k": "string"
+        },
+        "closeLabel": {
+          "k": "string"
+        },
+        "links": {
+          "k": "list",
+          "uid": "site.nav-links"
+        }
+      }
+    },
+    "site.footer-columns-links": {
+      "fields": {
+        "href": {
+          "k": "string"
+        },
+        "label": {
+          "k": "string"
+        }
+      }
+    },
+    "site.footer-columns": {
+      "fields": {
+        "title": {
+          "k": "string"
+        },
+        "links": {
+          "k": "list",
+          "uid": "site.footer-columns-links"
+        }
+      }
+    },
+    "site.footer-social": {
+      "fields": {
+        "icon": {
+          "k": "string"
+        },
+        "name": {
+          "k": "string"
+        },
+        "href": {
+          "k": "string"
+        }
+      }
+    },
+    "site.footer-legal": {
+      "fields": {
+        "href": {
+          "k": "string"
+        },
+        "label": {
+          "k": "string"
+        }
+      }
+    },
+    "site.footer": {
+      "fields": {
+        "homeLabel": {
+          "k": "string"
+        },
+        "columns": {
+          "k": "list",
+          "uid": "site.footer-columns"
+        },
+        "followTitle": {
+          "k": "string"
+        },
+        "social": {
+          "k": "list",
+          "uid": "site.footer-social"
+        },
+        "copyright": {
+          "k": "string"
+        },
+        "legal": {
+          "k": "list",
+          "uid": "site.footer-legal"
+        }
+      }
+    },
+    "site.brand": {
+      "fields": {
+        "wordmark": {
+          "k": "string"
+        }
+      }
+    },
+    "site.default-seo": {
+      "fields": {
+        "title": {
+          "k": "string"
+        },
+        "template": {
+          "k": "string"
+        },
+        "description": {
+          "k": "string"
+        }
+      }
+    },
+    "site.intro-posters": {
+      "fields": {
+        "theme": {
+          "k": "string"
+        },
+        "set": {
+          "k": "string"
+        },
+        "lines": {
+          "k": "lines"
+        }
+      }
+    },
+    "site.intro": {
+      "fields": {
+        "soundOn": {
+          "k": "string"
+        },
+        "soundOff": {
+          "k": "string"
+        },
+        "soundHint": {
+          "k": "string"
+        },
+        "skip": {
+          "k": "string"
+        },
+        "posterNote": {
+          "k": "lines"
+        },
+        "posters": {
+          "k": "list",
+          "uid": "site.intro-posters"
+        }
+      }
+    },
+    "site.watcher-lines": {
+      "fields": {
+        "idle": {
+          "k": "lines"
+        },
+        "going": {
+          "k": "lines"
+        },
+        "ready": {
+          "k": "lines"
+        },
+        "oops": {
+          "k": "lines"
+        },
+        "dozing": {
+          "k": "lines"
+        },
+        "name": {
+          "k": "lines"
+        },
+        "brand": {
+          "k": "lines"
+        },
+        "email": {
+          "k": "lines"
+        },
+        "phone": {
+          "k": "lines"
+        },
+        "message": {
+          "k": "lines"
+        }
+      }
+    },
+    "site.watcher": {
+      "fields": {
+        "lines": {
+          "k": "one",
+          "uid": "site.watcher-lines"
+        },
+        "greetName": {
+          "k": "string"
+        },
+        "greetBrand": {
+          "k": "string"
+        },
+        "hoverReady": {
+          "k": "string"
+        },
+        "hover": {
+          "k": "string"
+        },
+        "sendLabel": {
+          "k": "string"
+        },
+        "nextLabel": {
+          "k": "string"
+        }
+      }
+    },
+    "site.phone-field": {
+      "fields": {
+        "label": {
+          "k": "string"
+        },
+        "codeLabel": {
+          "k": "string"
+        },
+        "search": {
+          "k": "string"
+        },
+        "searchLabel": {
+          "k": "string"
+        },
+        "listLabel": {
+          "k": "string"
+        },
+        "empty": {
+          "k": "string"
+        }
+      }
+    },
+    "site.gallery": {
+      "fields": {
+        "play": {
+          "k": "string"
+        },
+        "open": {
+          "k": "string"
+        },
+        "andMore": {
+          "k": "string"
+        },
+        "previous": {
+          "k": "string"
+        },
+        "more": {
+          "k": "string"
+        },
+        "close": {
+          "k": "string"
+        },
+        "next": {
+          "k": "string"
+        },
+        "lightboxPrevious": {
+          "k": "string"
+        }
+      }
+    },
+    "site.page-change": {
+      "fields": {
+        "path": {
+          "k": "string"
+        },
+        "lines": {
+          "k": "lines"
+        }
+      }
+    },
+    "blocks.service-menu": {
+      "fields": {
+        "title": {
+          "k": "title"
+        },
+        "services": {
+          "k": "relation",
+          "to": "service"
+        },
+        "emptyText": {
+          "k": "string"
+        },
+        "sendLabel": {
+          "k": "string"
+        }
+      }
+    },
+    "site.whatsapp": {
+      "fields": {
+        "number": {
+          "k": "string"
+        },
+        "message": {
+          "k": "string"
+        },
+        "label": {
+          "k": "string"
+        }
+      }
+    },
+    "blocks.showreel": {
+      "fields": {
+        "image": {
+          "k": "media"
+        },
+        "video": {
+          "k": "media",
+          "optional": true
+        }
+      }
+    },
+    "blocks.testimonials": {
+      "fields": {
+        "title": {
+          "k": "title"
+        },
+        "quotes": {
+          "k": "list",
+          "uid": "parts.testimonials-quotes"
+        }
+      }
+    },
+    "parts.testimonials-quotes": {
+      "fields": {
+        "quote": {
+          "k": "string"
+        },
+        "name": {
+          "k": "string"
+        },
+        "brand": {
+          "k": "string"
+        }
+      }
+    },
+    "blocks.poster-pull": {
+      "fields": {
+        "title": {
+          "k": "title"
+        },
+        "lead": {
+          "k": "string"
+        },
+        "restoreLabel": {
+          "k": "string"
+        },
+        "pullLabel": {
+          "k": "string"
+        },
+        "posters": {
+          "k": "list",
+          "uid": "parts.not-found-posters"
+        },
+        "links": {
+          "k": "list",
+          "uid": "parts.not-found-links"
+        },
+        "revealTitle": {
+          "k": "string"
+        }
+      }
+    }
+  },
+  "collections": {
+    "service": {
+      "plural": "services",
+      "fields": {
+        "name": {
+          "k": "string"
+        },
+        "line": {
+          "k": "string"
+        },
+        "image": {
+          "k": "media"
+        },
+        "video": {
+          "k": "media",
+          "optional": true
+        },
+        "includes": {
+          "k": "lines"
+        }
+      }
+    },
+    "figure": {
+      "plural": "figures",
+      "fields": {
+        "label": {
+          "k": "string"
+        },
+        "value": {
+          "k": "integer"
+        },
+        "from": {
+          "k": "integer"
+        },
+        "paper": {
+          "k": "string"
+        },
+        "poster": {
+          "k": "lines"
+        }
+      }
+    },
+    "logo": {
+      "plural": "logos",
+      "asMedia": "image",
+      "fields": {
+        "name": {
+          "k": "string"
+        },
+        "image": {
+          "k": "media"
+        },
+        "imageAlt": {
+          "k": "string",
+          "hidden": true
+        }
+      }
+    },
+    "work": {
+      "plural": "works",
+      "fields": {
+        "title": {
+          "k": "string"
+        },
+        "text": {
+          "k": "string"
+        },
+        "sector": {
+          "k": "string"
+        },
+        "image": {
+          "k": "media"
+        },
+        "href": {
+          "k": "string"
+        },
+        "services": {
+          "k": "relation",
+          "to": "service",
+          "names": true
+        },
+        "hideTags": {
+          "k": "boolean"
+        }
+      }
+    }
+  },
+  "page": {
+    "slug": {
+      "k": "string"
+    },
+    "seoTitle": {
+      "k": "string",
+      "optional": true
+    },
+    "noindex": {
+      "k": "boolean"
+    },
+    "blocks": {
+      "k": "zone",
+      "uids": [
+        "blocks.page-head",
+        "blocks.contact-form",
+        "blocks.contact-ways",
+        "blocks.hero",
+        "blocks.figures",
+        "blocks.services",
+        "blocks.featured-work",
+        "blocks.partners",
+        "blocks.cta",
+        "blocks.not-found",
+        "blocks.legal",
+        "blocks.thank-you",
+        "blocks.project-head",
+        "blocks.project-hero",
+        "blocks.project-body",
+        "blocks.campaign",
+        "blocks.similar-work",
+        "blocks.next-project",
+        "blocks.why-frames",
+        "blocks.manifesto",
+        "blocks.process",
+        "blocks.team",
+        "blocks.work-list",
+        "blocks.service-menu",
+        "blocks.showreel",
+        "blocks.testimonials",
+        "blocks.poster-pull"
+      ]
+    },
+    "projectSections": {
+      "k": "zone",
+      "uids": [
+        "blocks.project-overview",
+        "blocks.project-gallery",
+        "blocks.project-results"
+      ]
+    }
+  },
+  "site": {
+    "nav": {
+      "k": "one",
+      "uid": "site.nav"
+    },
+    "footer": {
+      "k": "one",
+      "uid": "site.footer"
+    },
+    "brand": {
+      "k": "one",
+      "uid": "site.brand"
+    },
+    "skipLink": {
+      "k": "string"
+    },
+    "defaultSeo": {
+      "k": "one",
+      "uid": "site.default-seo"
+    },
+    "intro": {
+      "k": "one",
+      "uid": "site.intro"
+    },
+    "watcher": {
+      "k": "one",
+      "uid": "site.watcher"
+    },
+    "phoneField": {
+      "k": "one",
+      "uid": "site.phone-field"
+    },
+    "gallery": {
+      "k": "one",
+      "uid": "site.gallery"
+    },
+    "pageChange": {
+      "k": "list",
+      "uid": "site.page-change"
+    },
+    "whatsapp": {
+      "k": "one",
+      "uid": "site.whatsapp"
+    }
+  }
+}

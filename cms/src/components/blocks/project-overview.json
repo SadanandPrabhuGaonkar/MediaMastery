@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_blocks_project_overview",
+  "info": {
+    "displayName": "Project Overview"
+  },
+  "options": {},
+  "attributes": {
+    "anchor": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "scope": {
+      "type": "text"
+    }
+  }
+}

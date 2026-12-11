@@ -1,0 +1,662 @@
+{
+  "id": 1,
+  "documentId": "transforming-goa",
+  "slug": "transforming-goa",
+  "seo": {
+    "title": "Transforming Goa"
+  },
+  "blocks": [
+    {
+      "__component": "blocks.project-head",
+      "id": 21,
+      "breadcrumb": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Our work",
+          "href": "/work"
+        }
+      ],
+      "title": "Transforming Goa",
+      "logo": null
+    },
+    {
+      "__component": "blocks.project-hero",
+      "id": 22,
+      "image": {
+        "id": 30,
+        "documentId": "media-30",
+        "url": "/img/building.webp",
+        "alternativeText": "",
+        "width": 1248,
+        "height": 832,
+        "mime": "image/webp",
+        "name": "building.webp"
+      },
+      "parallax": "7"
+    },
+    {
+      "__component": "blocks.project-body",
+      "id": 29,
+      "navLabel": "On this project",
+      "name": "Transforming Goa",
+      "sector": "Community",
+      "logo": {
+        "id": 44,
+        "documentId": "media-44",
+        "url": "/img/goa.webp",
+        "alternativeText": "",
+        "width": 104,
+        "height": 85,
+        "mime": "image/webp",
+        "name": "goa.webp"
+      },
+      "ctaLabel": "Start a project",
+      "ctaHref": "/contact",
+      "sections": [
+        {
+          "anchor": "overview",
+          "label": "Services"
+        },
+        {
+          "anchor": "reels",
+          "label": "Reels"
+        },
+        {
+          "anchor": "photography",
+          "label": "Photography"
+        },
+        {
+          "anchor": "branding",
+          "label": "Branding"
+        },
+        {
+          "anchor": "website",
+          "label": "Web Design"
+        },
+        {
+          "anchor": "results",
+          "label": "Results"
+        }
+      ],
+      "blocks": [
+        {
+          "__component": "blocks.project-overview",
+          "id": 23,
+          "anchor": "overview",
+          "title": "Services offered",
+          "scope": [
+            "Reels",
+            "Photography",
+            "Branding",
+            "Web Design",
+            "Content Creation",
+            "Social Media Marketing",
+            "SEO Optimization",
+            "Email Marketing",
+            "Pay-Per-Click Advertising"
+          ]
+        },
+        {
+          "__component": "blocks.project-gallery",
+          "id": 24,
+          "anchor": "reels",
+          "title": "Reels",
+          "lead": "We made some great reels for Transforming Goa",
+          "body": "L'édition d'hiver met l'accent sur le contraste entre les paysages naturels gelés et l'hospitalité chaleureuse et intime des repas intérieurs coréens, des cérémonies du thé et des retraites dans les temples. Nous avons généré plus de 20 livrables cinématographiques destinés aux voyageurs d'hiver des marchés européens et nord-américains.",
+          "bodyLang": "fr",
+          "layout": "rail",
+          "shape": "tall",
+          "label": "Reels",
+          "items": [
+            {
+              "title": "Street food after dark",
+              "image": {
+                "id": 45,
+                "documentId": "media-45",
+                "url": "/img/skewers.webp",
+                "alternativeText": "",
+                "width": 600,
+                "height": 1050,
+                "mime": "image/webp",
+                "name": "skewers.webp"
+              }
+            },
+            {
+              "title": "Social cut",
+              "image": {
+                "id": 46,
+                "documentId": "media-46",
+                "url": "/img/reel-social.webp",
+                "alternativeText": "",
+                "width": 404,
+                "height": 720,
+                "mime": "image/webp",
+                "name": "reel-social.webp"
+              },
+              "video": {
+                "id": 47,
+                "documentId": "media-47",
+                "url": "/video/reel-social.mp4",
+                "alternativeText": "",
+                "width": 0,
+                "height": 0,
+                "mime": "video/mp4",
+                "name": "reel-social.mp4"
+              }
+            },
+            {
+              "title": "Temple morning",
+              "image": {
+                "id": 48,
+                "documentId": "media-48",
+                "url": "/img/temple.webp",
+                "alternativeText": "",
+                "width": 600,
+                "height": 1050,
+                "mime": "image/webp",
+                "name": "temple.webp"
+              }
+            },
+            {
+              "title": "The long way up",
+              "image": {
+                "id": 49,
+                "documentId": "media-49",
+                "url": "/img/hills.webp",
+                "alternativeText": "",
+                "width": 700,
+                "height": 1225,
+                "mime": "image/webp",
+                "name": "hills.webp"
+              }
+            },
+            {
+              "title": "Motion teaser",
+              "image": {
+                "id": 50,
+                "documentId": "media-50",
+                "url": "/img/reel-motion.webp",
+                "alternativeText": "",
+                "width": 280,
+                "height": 500,
+                "mime": "image/webp",
+                "name": "reel-motion.webp"
+              },
+              "video": {
+                "id": 51,
+                "documentId": "media-51",
+                "url": "/video/reel-motion.mp4",
+                "alternativeText": "",
+                "width": 0,
+                "height": 0,
+                "mime": "video/mp4",
+                "name": "reel-motion.mp4"
+              }
+            },
+            {
+              "title": "Festival night",
+              "image": {
+                "id": 52,
+                "documentId": "media-52",
+                "url": "/img/dancers.webp",
+                "alternativeText": "",
+                "width": 292,
+                "height": 512,
+                "mime": "image/webp",
+                "name": "dancers.webp"
+              }
+            },
+            {
+              "title": "Planting season",
+              "image": {
+                "id": 53,
+                "documentId": "media-53",
+                "url": "/img/planting.webp",
+                "alternativeText": "",
+                "width": 800,
+                "height": 1422,
+                "mime": "image/webp",
+                "name": "planting.webp"
+              }
+            },
+            {
+              "title": "Brand loop",
+              "image": {
+                "id": 54,
+                "documentId": "media-54",
+                "url": "/img/reel-crystal.webp",
+                "alternativeText": "",
+                "width": 280,
+                "height": 500,
+                "mime": "image/webp",
+                "name": "reel-crystal.webp"
+              },
+              "video": {
+                "id": 55,
+                "documentId": "media-55",
+                "url": "/video/reel-crystal.mp4",
+                "alternativeText": "",
+                "width": 0,
+                "height": 0,
+                "mime": "video/mp4",
+                "name": "reel-crystal.mp4"
+              }
+            }
+          ]
+        },
+        {
+          "__component": "blocks.project-gallery",
+          "id": 25,
+          "anchor": "photography",
+          "title": "Photography",
+          "lead": "We made some great photography for Transforming Goa",
+          "body": "L'édition d'hiver met l'accent sur le contraste entre les paysages naturels gelés et l'hospitalité chaleureuse et intime des repas intérieurs coréens, des cérémonies du thé et des retraites dans les temples. Nous avons généré plus de 20 livrables cinématographiques destinés aux voyageurs d'hiver des marchés européens et nord-américains.",
+          "bodyLang": "fr",
+          "layout": "grid",
+          "shape": "tall",
+          "label": "Photography",
+          "items": [
+            {
+              "title": "Market",
+              "image": {
+                "id": 56,
+                "documentId": "media-56",
+                "url": "/img/market.webp",
+                "alternativeText": "",
+                "width": 1152,
+                "height": 896,
+                "mime": "image/webp",
+                "name": "market.webp"
+              }
+            },
+            {
+              "title": "Neon streets",
+              "image": {
+                "id": 57,
+                "documentId": "media-57",
+                "url": "/img/neon.webp",
+                "alternativeText": "",
+                "width": 700,
+                "height": 544,
+                "mime": "image/webp",
+                "name": "neon.webp"
+              }
+            },
+            {
+              "title": "Portrait",
+              "image": {
+                "id": 58,
+                "documentId": "media-58",
+                "url": "/img/hanbok.webp",
+                "alternativeText": "",
+                "width": 700,
+                "height": 544,
+                "mime": "image/webp",
+                "name": "hanbok.webp"
+              }
+            },
+            {
+              "title": "The gate",
+              "image": {
+                "id": 59,
+                "documentId": "media-59",
+                "url": "/img/gate.webp",
+                "alternativeText": "",
+                "width": 700,
+                "height": 700,
+                "mime": "image/webp",
+                "name": "gate.webp"
+              }
+            },
+            {
+              "title": "Coast",
+              "image": {
+                "id": 60,
+                "documentId": "media-60",
+                "url": "/img/ocean.webp",
+                "alternativeText": "",
+                "width": 1024,
+                "height": 1024,
+                "mime": "image/webp",
+                "name": "ocean.webp"
+              }
+            },
+            {
+              "title": "Pottery",
+              "image": {
+                "id": 37,
+                "documentId": "media-37",
+                "url": "/img/pottery.webp",
+                "alternativeText": "",
+                "width": 700,
+                "height": 700,
+                "mime": "image/webp",
+                "name": "pottery.webp"
+              }
+            },
+            {
+              "title": "Studio colour",
+              "image": {
+                "id": 61,
+                "documentId": "media-61",
+                "url": "/img/paint.webp",
+                "alternativeText": "",
+                "width": 1300,
+                "height": 1300,
+                "mime": "image/webp",
+                "name": "paint.webp"
+              }
+            },
+            {
+              "title": "Planning day",
+              "image": {
+                "id": 1,
+                "documentId": "media-1",
+                "url": "/img/meeting.webp",
+                "alternativeText": "",
+                "width": 610,
+                "height": 412,
+                "mime": "image/webp",
+                "name": "meeting.webp"
+              }
+            },
+            {
+              "title": "On set",
+              "image": {
+                "id": 2,
+                "documentId": "media-2",
+                "url": "/img/camera.webp",
+                "alternativeText": "",
+                "width": 1248,
+                "height": 832,
+                "mime": "image/webp",
+                "name": "camera.webp"
+              }
+            },
+            {
+              "title": "Landscape",
+              "image": {
+                "id": 6,
+                "documentId": "media-6",
+                "url": "/img/artistry.webp",
+                "alternativeText": "",
+                "width": 610,
+                "height": 412,
+                "mime": "image/webp",
+                "name": "artistry.webp"
+              }
+            },
+            {
+              "title": "Collage",
+              "image": {
+                "id": 62,
+                "documentId": "media-62",
+                "url": "/img/collage.webp",
+                "alternativeText": "",
+                "width": 500,
+                "height": 500,
+                "mime": "image/webp",
+                "name": "collage.webp"
+              }
+            }
+          ]
+        },
+        {
+          "__component": "blocks.project-gallery",
+          "id": 26,
+          "anchor": "branding",
+          "title": "Branding",
+          "lead": "We made some awesome branding updates for Transforming Goa as well.",
+          "body": "L'édition d'hiver met l'accent sur le contraste entre les paysages naturels gelés et l'hospitalité chaleureuse et intime des repas intérieurs coréens, des cérémonies du thé et des retraites dans les temples. Nous avons généré plus de 20 livrables cinématographiques destinés aux voyageurs d'hiver des marchés européens et nord-américains.",
+          "bodyLang": "fr",
+          "layout": "rail",
+          "shape": "wide",
+          "label": "Branding",
+          "items": [
+            {
+              "title": "Identity film",
+              "image": {
+                "id": 63,
+                "documentId": "media-63",
+                "url": "/img/crystal-poster.webp",
+                "alternativeText": "",
+                "width": 500,
+                "height": 500,
+                "mime": "image/webp",
+                "name": "crystal-poster.webp"
+              },
+              "video": {
+                "id": 64,
+                "documentId": "media-64",
+                "url": "/video/crystal.mp4",
+                "alternativeText": "",
+                "width": 0,
+                "height": 0,
+                "mime": "video/mp4",
+                "name": "crystal.mp4"
+              }
+            },
+            {
+              "title": "Motion system",
+              "image": {
+                "id": 3,
+                "documentId": "media-3",
+                "url": "/img/motion-poster.webp",
+                "alternativeText": "",
+                "width": 500,
+                "height": 500,
+                "mime": "image/webp",
+                "name": "motion-poster.webp"
+              },
+              "video": {
+                "id": 4,
+                "documentId": "media-4",
+                "url": "/video/motion.mp4",
+                "alternativeText": "",
+                "width": 0,
+                "height": 0,
+                "mime": "video/mp4",
+                "name": "motion.mp4"
+              }
+            },
+            {
+              "title": "Social identity",
+              "image": {
+                "id": 32,
+                "documentId": "media-32",
+                "url": "/img/social-poster.webp",
+                "alternativeText": "",
+                "width": 720,
+                "height": 720,
+                "mime": "image/webp",
+                "name": "social-poster.webp"
+              },
+              "video": {
+                "id": 33,
+                "documentId": "media-33",
+                "url": "/video/social.mp4",
+                "alternativeText": "",
+                "width": 0,
+                "height": 0,
+                "mime": "video/mp4",
+                "name": "social.mp4"
+              }
+            }
+          ]
+        },
+        {
+          "__component": "blocks.project-gallery",
+          "id": 27,
+          "anchor": "website",
+          "title": "Web Design",
+          "lead": "We made some awesome website updates for Transforming Goa as well.",
+          "body": "L'édition d'hiver met l'accent sur le contraste entre les paysages naturels gelés et l'hospitalité chaleureuse et intime des repas intérieurs coréens, des cérémonies du thé et des retraites dans les temples. Nous avons généré plus de 20 livrables cinématographiques destinés aux voyageurs d'hiver des marchés européens et nord-américains.",
+          "bodyLang": "fr",
+          "layout": "rail",
+          "shape": "wide",
+          "label": "Web design",
+          "items": [
+            {
+              "title": "Goa is changing. Are you paying attention?",
+              "image": {
+                "id": 65,
+                "documentId": "media-65",
+                "url": "/img/web.webp",
+                "alternativeText": "",
+                "width": 1600,
+                "height": 959,
+                "mime": "image/webp",
+                "name": "web.webp"
+              },
+              "href": "https://example.com"
+            }
+          ]
+        },
+        {
+          "__component": "blocks.project-results",
+          "id": 28,
+          "anchor": "results",
+          "title": "Results",
+          "lead": "We made some awesome website updates for Transforming Goa as well.",
+          "figures": {
+            "$ref": "figures"
+          }
+        }
+      ]
+    },
+    {
+      "__component": "blocks.campaign",
+      "id": 30,
+      "tag": "Signature Campaign",
+      "title": [
+        [
+          "Passport ",
+          {
+            "t": "Campaign"
+          }
+        ]
+      ],
+      "body": "Goa has always sold a holiday. Our job was to sell a home. Through a mix of cinematic reels and lifestyle photography, we repositioned the destination in the minds of buyers — shifting the narrative from “where you vacation” to “where you belong.” The campaign reframed everyday moments — morning coffee by the coast, work-from-anywhere afternoons, sunset walks — as the actual product being sold.",
+      "railLabel": "Campaign",
+      "items": [
+        {
+          "title": "Where you belong",
+          "image": {
+            "id": 60,
+            "documentId": "media-60",
+            "url": "/img/ocean.webp",
+            "alternativeText": "",
+            "width": 1024,
+            "height": 1024,
+            "mime": "image/webp",
+            "name": "ocean.webp"
+          }
+        },
+        {
+          "title": "Slow mornings",
+          "image": {
+            "id": 53,
+            "documentId": "media-53",
+            "url": "/img/planting.webp",
+            "alternativeText": "",
+            "width": 800,
+            "height": 1422,
+            "mime": "image/webp",
+            "name": "planting.webp"
+          }
+        },
+        {
+          "title": "Work from anywhere",
+          "image": {
+            "id": 56,
+            "documentId": "media-56",
+            "url": "/img/market.webp",
+            "alternativeText": "",
+            "width": 1152,
+            "height": 896,
+            "mime": "image/webp",
+            "name": "market.webp"
+          }
+        },
+        {
+          "title": "Sunset walks",
+          "image": {
+            "id": 52,
+            "documentId": "media-52",
+            "url": "/img/dancers.webp",
+            "alternativeText": "",
+            "width": 292,
+            "height": 512,
+            "mime": "image/webp",
+            "name": "dancers.webp"
+          }
+        },
+        {
+          "title": "Quiet hours",
+          "image": {
+            "id": 48,
+            "documentId": "media-48",
+            "url": "/img/temple.webp",
+            "alternativeText": "",
+            "width": 600,
+            "height": 1050,
+            "mime": "image/webp",
+            "name": "temple.webp"
+          }
+        },
+        {
+          "title": "City nights",
+          "image": {
+            "id": 57,
+            "documentId": "media-57",
+            "url": "/img/neon.webp",
+            "alternativeText": "",
+            "width": 700,
+            "height": 544,
+            "mime": "image/webp",
+            "name": "neon.webp"
+          }
+        }
+      ]
+    },
+    {
+      "__component": "blocks.similar-work",
+      "id": 31,
+      "title": [
+        [
+          "Similar Work"
+        ],
+        [
+          "For ",
+          {
+            "t": "Other Partners"
+          }
+        ]
+      ],
+      "logos": {
+        "$ref": "logos"
+      }
+    },
+    {
+      "__component": "blocks.next-project",
+      "id": 32,
+      "eyebrow": "Up next",
+      "title": "Real Estate",
+      "href": "/work",
+      "image": {
+        "id": 7,
+        "documentId": "media-7",
+        "url": "/img/van.webp",
+        "alternativeText": "",
+        "width": 1880,
+        "height": 1058,
+        "mime": "image/webp",
+        "name": "van.webp"
+      },
+      "parallax": "12"
+    }
+  ]
+}

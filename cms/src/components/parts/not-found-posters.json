@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_parts_not_found_posters",
+  "info": {
+    "displayName": "Not Found Posters"
+  },
+  "options": {},
+  "attributes": {
+    "paper": {
+      "type": "string"
+    },
+    "lines": {
+      "type": "text"
+    },
+    "foot": {
+      "type": "string"
+    }
+  }
+}

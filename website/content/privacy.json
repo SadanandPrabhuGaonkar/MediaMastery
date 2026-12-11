@@ -1,0 +1,122 @@
+{
+  "id": 1,
+  "documentId": "privacy",
+  "slug": "privacy",
+  "seo": {
+    "title": "Privacy Policy"
+  },
+  "blocks": [
+    {
+      "__component": "blocks.legal",
+      "id": 33,
+      "title": "Privacy Policy",
+      "homeLabel": "Home",
+      "sections": [
+        {
+          "heading": "Privacy and Secure Usage Policy",
+          "body": [
+            {
+              "text": "Thank you for visiting Media Mastery and for reading our Privacy and Secure Usage Policy. It explains what information we may gather about you when you visit our website and how we may use it."
+            },
+            {
+              "text": "We take reasonable care to protect personal information from loss, unauthorised access, misuse, alteration and disclosure, and we limit access to the people who need it to do their work."
+            }
+          ]
+        },
+        {
+          "heading": "Data Collection",
+          "body": [
+            {
+              "text": "When your browser asks for a page, a web server may record:"
+            },
+            {
+              "list": [
+                "The internet address of the device or provider you connect through",
+                "The date and time of your visit",
+                "The page you came from and the page you asked for",
+                "The amount of data sent to your device",
+                "Your browser, operating system and device type"
+              ]
+            },
+            {
+              "text": "If you use our contact form, we also receive the name, phone number, email address, brand name and message you type into it."
+            }
+          ]
+        },
+        {
+          "heading": "Use of Information",
+          "body": [
+            {
+              "text": "We use visit records to understand how the site is used and to improve it. We use contact details to answer your enquiry and to discuss the work you asked about."
+            },
+            {
+              "text": "We do not sell your personal information. We share it only when the law or an authorised official investigation requires it, or to protect the security of our systems."
+            }
+          ]
+        },
+        {
+          "heading": "Email",
+          "body": [
+            {
+              "text": "When you write to us, we use your details to reply and to help with your request. This may mean passing your message to the person at Media Mastery best placed to answer it. We keep correspondence only as long as it is needed."
+            }
+          ]
+        },
+        {
+          "heading": "Cookies",
+          "body": [
+            {
+              "text": "This website does not set tracking or advertising cookies."
+            },
+            {
+              "text": "It saves one small preference in your own browser: which opening poster to show next. It does not identify you, and you can remove it by clearing your browser data."
+            }
+          ]
+        },
+        {
+          "heading": "Usage Restrictions",
+          "body": [
+            {
+              "text": "By using this website, you agree not to:"
+            },
+            {
+              "list": [
+                "Upload or send viruses, corrupted data or other harmful software",
+                "Do anything that affects the confidentiality, integrity or availability of the site",
+                "Use any method or program that interferes with how the site works",
+                "Upload material you do not own or have permission to use",
+                "Publish material that is unlawful, defamatory or offensive",
+                "Place an unreasonably large load on the site's infrastructure"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "General Provisions",
+          "body": [
+            {
+              "text": "By using this site, you agree to this Privacy Policy. We may change any part of it at any time, and your continued use of the site after a change means you accept it."
+            },
+            {
+              "text": "Questions or comments about this policy can be sent to hello@mediamastery.in."
+            }
+          ]
+        }
+      ],
+      "note": "Draft wording, to be reviewed before the site goes live. © Copyright 2026 Media Mastery. All rights reserved."
+    },
+    {
+      "__component": "blocks.cta",
+      "id": 34,
+      "lines": [
+        "Let’s create",
+        "something for"
+      ],
+      "inputPlaceholder": "your brand",
+      "inputLabel": "Type your brand name",
+      "noteEmpty": "Type your brand’s name to begin.",
+      "noteFilled": "Looks good up there.",
+      "buttonLabel": "Let’s talk"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+node_modules
+.next
+_figma
+_backup/
+.vercel
+_compare/
+.env*
+test-results/
+playwright-report/
+tsconfig.tsbuildinfo

@@ -1,0 +1,118 @@
+{
+  "id": 1,
+  "documentId": "services",
+  "slug": "services",
+  "seo": {
+    "title": "Services"
+  },
+  "blocks": [
+    {
+      "__component": "blocks.page-head",
+      "id": 39,
+      "title": "SERVICES",
+      "lead": "Strategy, production and everything it takes to get you seen."
+    },
+    {
+      "__component": "blocks.project-hero",
+      "id": 92,
+      "image": {
+        "id": 31,
+        "documentId": "media-31",
+        "url": "/img/hero.webp",
+        "alternativeText": "A film crew shooting in a studio",
+        "width": 2560,
+        "height": 1440,
+        "mime": "image/webp",
+        "name": "hero.webp"
+      },
+      "parallax": "7"
+    },
+    {
+      "__component": "blocks.service-menu",
+      "id": 43,
+      "title": [
+        [
+          "Pick what"
+        ],
+        [
+          {
+            "t": "you need"
+          }
+        ]
+      ],
+      "services": {
+        "$ref": "services"
+      },
+      "emptyText": "Tick what you need and we’ll start there.",
+      "sendLabel": "Start the brief"
+    },
+    {
+      "__component": "blocks.showreel",
+      "id": 91,
+      "image": {
+        "id": 63,
+        "documentId": "media-63",
+        "url": "/img/crystal-poster.webp",
+        "alternativeText": "",
+        "width": 500,
+        "height": 500,
+        "mime": "image/webp",
+        "name": "crystal-poster.webp"
+      },
+      "video": {
+        "id": 64,
+        "documentId": "media-64",
+        "url": "/video/crystal.mp4",
+        "alternativeText": "",
+        "width": 0,
+        "height": 0,
+        "mime": "video/mp4",
+        "name": "crystal.mp4"
+      }
+    },
+    {
+      "__component": "blocks.testimonials",
+      "id": 92,
+      "title": [
+        [
+          "What our"
+        ],
+        [
+          {
+            "t": "clients say"
+          }
+        ]
+      ],
+      "quotes": [
+        {
+          "quote": "Sample quote one. This is where a client says what changed after working with Media Mastery.",
+          "name": "Client name",
+          "brand": "Brand one"
+        },
+        {
+          "quote": "Sample quote two. A line about the shoots, the ideas and how quickly the team moved.",
+          "name": "Client name",
+          "brand": "Brand two"
+        },
+        {
+          "quote": "Sample quote three. Something about the numbers, the enquiries or the people who noticed.",
+          "name": "Client name",
+          "brand": "Brand three"
+        }
+      ]
+    },
+    {
+      "__component": "blocks.cta",
+      "id": 42,
+      "lines": [
+        "Let’s create",
+        "something for"
+      ],
+      "inputPlaceholder": "your brand",
+      "inputLabel": "Type your brand name",
+      "noteEmpty": "Type your brand’s name to begin.",
+      "noteFilled": "Looks good up there.",
+      "buttonLabel": "Let’s talk"
+    }
+  ]
+}

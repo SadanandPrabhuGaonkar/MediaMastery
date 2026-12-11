@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_site_footer_legal",
+  "info": {
+    "displayName": "Footer Legal"
+  },
+  "options": {},
+  "attributes": {
+    "href": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    }
+  }
+}

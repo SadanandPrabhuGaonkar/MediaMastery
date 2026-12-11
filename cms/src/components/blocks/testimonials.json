@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_blocks_testimonials",
+  "info": {
+    "displayName": "Testimonials"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "quotes": {
+      "type": "component",
+      "component": "parts.testimonials-quotes",
+      "repeatable": true
+    }
+  }
+}

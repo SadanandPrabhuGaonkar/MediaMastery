@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_site_whatsapp",
+  "info": {
+    "displayName": "WhatsApp"
+  },
+  "options": {},
+  "attributes": {
+    "number": {
+      "type": "string"
+    },
+    "message": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    }
+  }
+}

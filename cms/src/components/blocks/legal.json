@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_blocks_legal",
+  "info": {
+    "displayName": "Legal"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "homeLabel": {
+      "type": "string"
+    },
+    "sections": {
+      "type": "component",
+      "component": "parts.legal-sections",
+      "repeatable": true
+    },
+    "note": {
+      "type": "string"
+    }
+  }
+}

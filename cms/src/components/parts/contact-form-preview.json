@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_parts_contact_form_preview",
+  "info": {
+    "displayName": "Contact Form Preview"
+  },
+  "options": {},
+  "attributes": {
+    "opening": {
+      "type": "string"
+    },
+    "fallbackBrand": {
+      "type": "string"
+    },
+    "closing": {
+      "type": "string"
+    },
+    "emptyServices": {
+      "type": "string"
+    }
+  }
+}

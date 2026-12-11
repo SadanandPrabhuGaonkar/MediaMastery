@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_site_nav",
+  "info": {
+    "displayName": "Nav"
+  },
+  "options": {},
+  "attributes": {
+    "homeLabel": {
+      "type": "string"
+    },
+    "mainLabel": {
+      "type": "string"
+    },
+    "openLabel": {
+      "type": "string"
+    },
+    "closeLabel": {
+      "type": "string"
+    },
+    "links": {
+      "type": "component",
+      "component": "site.nav-links",
+      "repeatable": true
+    }
+  }
+}

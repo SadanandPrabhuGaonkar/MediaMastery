@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_parts_testimonials_quotes",
+  "info": {
+    "displayName": "Testimonials Quotes"
+  },
+  "options": {},
+  "attributes": {
+    "quote": {
+      "type": "text"
+    },
+    "name": {
+      "type": "string"
+    },
+    "brand": {
+      "type": "string"
+    }
+  }
+}

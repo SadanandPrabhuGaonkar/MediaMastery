@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_site_intro",
+  "info": {
+    "displayName": "Intro"
+  },
+  "options": {},
+  "attributes": {
+    "soundOn": {
+      "type": "string"
+    },
+    "soundOff": {
+      "type": "string"
+    },
+    "soundHint": {
+      "type": "string"
+    },
+    "skip": {
+      "type": "string"
+    },
+    "posterNote": {
+      "type": "text"
+    },
+    "posters": {
+      "type": "component",
+      "component": "site.intro-posters",
+      "repeatable": true
+    }
+  }
+}

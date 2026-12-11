@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_blocks_showreels",
+  "info": {
+    "displayName": "Full screen video or image"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "imageAlt": {
+      "type": "string"
+    },
+    "video": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "videos"
+      ]
+    },
+    "videoAlt": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_site_nav_links",
+  "info": {
+    "displayName": "Nav Links"
+  },
+  "options": {},
+  "attributes": {
+    "href": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    }
+  }
+}

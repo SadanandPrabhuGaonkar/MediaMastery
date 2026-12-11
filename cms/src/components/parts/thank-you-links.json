@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_parts_thank_you_links",
+  "info": {
+    "displayName": "Thank You Links"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "href": {
+      "type": "string"
+    }
+  }
+}

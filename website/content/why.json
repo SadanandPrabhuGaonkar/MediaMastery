@@ -1,0 +1,322 @@
+{
+  "id": 1,
+  "documentId": "why",
+  "slug": "why",
+  "seo": {
+    "title": "Why Media Mastery"
+  },
+  "blocks": [
+    {
+      "__component": "blocks.page-head",
+      "id": 10,
+      "title": "WHY MEDIA MASTERY",
+      "lead": "The people, the numbers and the way we work."
+    },
+    {
+      "__component": "blocks.why-frames",
+      "id": 11,
+      "label": "Our work in three frames",
+      "frames": [
+        {
+          "image": {
+            "id": 34,
+            "documentId": "media-34",
+            "url": "/img/runner.webp",
+            "alternativeText": "A runner on a desert road at sunrise",
+            "width": 1248,
+            "height": 832,
+            "mime": "image/webp",
+            "name": "runner.webp"
+          },
+          "parallax": "3",
+          "drift": -110,
+          "order": 1
+        },
+        {
+          "image": {
+            "id": 35,
+            "documentId": "media-35",
+            "url": "/img/camera.webp",
+            "alternativeText": "A cinema camera and monitor on a neon-lit street",
+            "width": 1248,
+            "height": 832,
+            "mime": "image/webp",
+            "name": "camera.webp"
+          },
+          "parallax": "6",
+          "drift": 60,
+          "order": 0
+        },
+        {
+          "image": {
+            "id": 36,
+            "documentId": "media-36",
+            "url": "/img/neon.webp",
+            "alternativeText": "A curved building traced in coloured light",
+            "width": 700,
+            "height": 544,
+            "mime": "image/webp",
+            "name": "neon.webp"
+          },
+          "parallax": "11",
+          "drift": -190,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "__component": "blocks.manifesto",
+      "id": 12,
+      "text": "We’re a creative agency in Goa. We plan the story, shoot it, and put it where *people* *are* *looking.* Then we measure what it did."
+    },
+    {
+      "__component": "blocks.figures",
+      "id": 13,
+      "title": [
+        [
+          "We create"
+        ],
+        [
+          {
+            "t": "stories that move"
+          }
+        ]
+      ],
+      "figures": {
+        "$ref": "figures"
+      }
+    },
+    {
+      "__component": "blocks.process",
+      "id": 14,
+      "title": [
+        [
+          "How the work"
+        ],
+        [
+          {
+            "t": "gets made"
+          }
+        ]
+      ],
+      "steps": [
+        {
+          "name": "Listen",
+          "line": "We start with your business: who you need to reach, and what you want them to do.",
+          "image": {
+            "id": 1,
+            "documentId": "media-1",
+            "url": "/img/meeting.webp",
+            "alternativeText": "",
+            "width": 610,
+            "height": 412,
+            "mime": "image/webp",
+            "name": "meeting.webp"
+          }
+        },
+        {
+          "name": "Plan",
+          "line": "One clear idea, a content plan and a calendar, agreed before a camera comes out.",
+          "image": {
+            "id": 9,
+            "documentId": "media-9",
+            "url": "/img/creator.webp",
+            "alternativeText": "",
+            "width": 1600,
+            "height": 1066,
+            "mime": "image/webp",
+            "name": "creator.webp"
+          }
+        },
+        {
+          "name": "Make",
+          "line": "Shoots, design and edits handled by one crew, so it all looks and sounds like you.",
+          "image": {
+            "id": 37,
+            "documentId": "media-37",
+            "url": "/img/pottery.webp",
+            "alternativeText": "",
+            "width": 700,
+            "height": 700,
+            "mime": "image/webp",
+            "name": "pottery.webp"
+          }
+        },
+        {
+          "name": "Measure",
+          "line": "We watch what people do with it, keep what works and sharpen the rest.",
+          "image": {
+            "id": 8,
+            "documentId": "media-8",
+            "url": "/img/laptop.webp",
+            "alternativeText": "",
+            "width": 1600,
+            "height": 1068,
+            "mime": "image/webp",
+            "name": "laptop.webp"
+          }
+        }
+      ]
+    },
+    {
+      "__component": "blocks.showreel",
+      "id": 91,
+      "image": {
+        "id": 63,
+        "documentId": "media-63",
+        "url": "/img/crystal-poster.webp",
+        "alternativeText": "",
+        "width": 500,
+        "height": 500,
+        "mime": "image/webp",
+        "name": "crystal-poster.webp"
+      },
+      "video": {
+        "id": 64,
+        "documentId": "media-64",
+        "url": "/video/crystal.mp4",
+        "alternativeText": "",
+        "width": 0,
+        "height": 0,
+        "mime": "video/mp4",
+        "name": "crystal.mp4"
+      }
+    },
+    {
+      "__component": "blocks.team",
+      "id": 15,
+      "title": [
+        [
+          "Meet the"
+        ],
+        [
+          {
+            "t": "people behind it"
+          }
+        ]
+      ],
+      "people": [
+        {
+          "name": "Sadanand Prabhugaonkar",
+          "role": "Founder",
+          "image": {
+            "id": 38,
+            "documentId": "media-38",
+            "url": "/img/team-sadanand.webp",
+            "alternativeText": "Sadanand Prabhugaonkar",
+            "width": 867,
+            "height": 1300,
+            "mime": "image/webp",
+            "name": "team-sadanand.webp"
+          }
+        },
+        {
+          "name": "Arjun Mehta",
+          "role": "Founder",
+          "image": {
+            "id": 39,
+            "documentId": "media-39",
+            "url": "/img/team-arjun.webp",
+            "alternativeText": "Arjun Mehta",
+            "width": 867,
+            "height": 1300,
+            "mime": "image/webp",
+            "name": "team-arjun.webp"
+          }
+        },
+        {
+          "name": "Deepak Kalal",
+          "role": "Founder",
+          "image": {
+            "id": 40,
+            "documentId": "media-40",
+            "url": "/img/team-deepak.webp",
+            "alternativeText": "Deepak Kalal",
+            "width": 700,
+            "height": 1050,
+            "mime": "image/webp",
+            "name": "team-deepak.webp"
+          }
+        },
+        {
+          "name": "Arjun Mehta",
+          "role": "Founder",
+          "image": {
+            "id": 41,
+            "documentId": "media-41",
+            "url": "/img/team-4.webp",
+            "alternativeText": "Arjun Mehta",
+            "width": 867,
+            "height": 1300,
+            "mime": "image/webp",
+            "name": "team-4.webp"
+          }
+        }
+      ]
+    },
+    {
+      "__component": "blocks.partners",
+      "id": 16,
+      "title": [
+        [
+          "Partnering with"
+        ],
+        [
+          "ambitious"
+        ],
+        [
+          {
+            "t": "global leaders"
+          }
+        ]
+      ],
+      "logos": {
+        "$ref": "logos"
+      }
+    },
+    {
+      "__component": "blocks.testimonials",
+      "id": 92,
+      "title": [
+        [
+          "What our"
+        ],
+        [
+          {
+            "t": "clients say"
+          }
+        ]
+      ],
+      "quotes": [
+        {
+          "quote": "Sample quote one. This is where a client says what changed after working with Media Mastery.",
+          "name": "Client name",
+          "brand": "Brand one"
+        },
+        {
+          "quote": "Sample quote two. A line about the shoots, the ideas and how quickly the team moved.",
+          "name": "Client name",
+          "brand": "Brand two"
+        },
+        {
+          "quote": "Sample quote three. Something about the numbers, the enquiries or the people who noticed.",
+          "name": "Client name",
+          "brand": "Brand three"
+        }
+      ]
+    },
+    {
+      "__component": "blocks.cta",
+      "id": 17,
+      "lines": [
+        "Let’s create",
+        "something for"
+      ],
+      "inputPlaceholder": "your brand",
+      "inputLabel": "Type your brand name",
+      "noteEmpty": "Type your brand’s name to begin.",
+      "noteFilled": "Looks good up there.",
+      "buttonLabel": "Let’s talk"
+    }
+  ]
+}

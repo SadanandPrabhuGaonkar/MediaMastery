@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_blocks_project_hero",
+  "info": {
+    "displayName": "Project Hero"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "imageAlt": {
+      "type": "string"
+    },
+    "parallax": {
+      "type": "string"
+    }
+  }
+}

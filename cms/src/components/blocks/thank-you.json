@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_blocks_thank_you",
+  "info": {
+    "displayName": "Thank You"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "lead": {
+      "type": "string"
+    },
+    "links": {
+      "type": "component",
+      "component": "parts.thank-you-links",
+      "repeatable": true
+    },
+    "fallbackBrand": {
+      "type": "string"
+    },
+    "onWall": {
+      "type": "string"
+    },
+    "stamp": {
+      "type": "string"
+    }
+  }
+}

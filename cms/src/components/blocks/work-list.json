@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_blocks_work_list",
+  "info": {
+    "displayName": "Work List"
+  },
+  "options": {},
+  "attributes": {
+    "works": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::work.work"
+    },
+    "allLabel": {
+      "type": "string"
+    },
+    "sectorLabel": {
+      "type": "string"
+    },
+    "emptyText": {
+      "type": "string"
+    },
+    "resetLabel": {
+      "type": "string"
+    },
+    "searchPlaceholder": {
+      "type": "string"
+    },
+    "searchLabel": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "kind": "collectionType",
+  "collectionName": "enquiries",
+  "info": { "singularName": "enquiry", "pluralName": "enquiries", "displayName": "Enquiry", "description": "Messages sent from the contact form" },
+  "options": { "draftAndPublish": false },
+  "attributes": {
+    "name": { "type": "string", "required": true, "maxLength": 100 },
+    "brand": { "type": "string", "required": true, "maxLength": 100 },
+    "email": { "type": "email", "required": true },
+    "phone": { "type": "string", "required": true, "maxLength": 40 },
+    "country": { "type": "string", "maxLength": 4 },
+    "services": { "type": "text" },
+    "message": { "type": "text", "maxLength": 4000 },
+    "handled": { "type": "boolean", "default": false }
+  }
+}

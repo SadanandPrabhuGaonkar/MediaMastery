@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_site_gallery",
+  "info": {
+    "displayName": "Gallery"
+  },
+  "options": {},
+  "attributes": {
+    "play": {
+      "type": "string"
+    },
+    "open": {
+      "type": "string"
+    },
+    "andMore": {
+      "type": "string"
+    },
+    "previous": {
+      "type": "string"
+    },
+    "more": {
+      "type": "string"
+    },
+    "close": {
+      "type": "string"
+    },
+    "next": {
+      "type": "string"
+    },
+    "lightboxPrevious": {
+      "type": "string"
+    }
+  }
+}

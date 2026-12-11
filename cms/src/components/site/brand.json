@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_site_brand",
+  "info": {
+    "displayName": "Brand"
+  },
+  "options": {},
+  "attributes": {
+    "wordmark": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_blocks_project_gallery",
+  "info": {
+    "displayName": "Project Gallery"
+  },
+  "options": {},
+  "attributes": {
+    "anchor": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "lead": {
+      "type": "string"
+    },
+    "body": {
+      "type": "text"
+    },
+    "bodyLang": {
+      "type": "string"
+    },
+    "layout": {
+      "type": "string"
+    },
+    "shape": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    },
+    "items": {
+      "type": "component",
+      "component": "parts.project-gallery-items",
+      "repeatable": true
+    }
+  }
+}

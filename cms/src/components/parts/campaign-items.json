@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_parts_campaign_items",
+  "info": {
+    "displayName": "Campaign Items"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "imageAlt": {
+      "type": "string"
+    }
+  }
+}

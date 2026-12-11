@@ -1,0 +1,89 @@
+{
+  "id": 1,
+  "documentId": "not-found",
+  "slug": "not-found",
+  "seo": {},
+  "blocks": [
+    {
+      "__component": "blocks.not-found",
+      "id": 38,
+      "title": [
+        [
+          "404%"
+        ],
+        [
+          {
+            "t": "engagement"
+          }
+        ]
+      ],
+      "lead": "This page doesn’t fit our content strategy. Let’s get you back on message.",
+      "links": [
+        {
+          "label": "Back to home",
+          "href": "/"
+        },
+        {
+          "label": "See our work",
+          "href": "/work"
+        }
+      ],
+      "bareTitle": "Bare wall.",
+      "restoreLabel": "Paste them back up",
+      "pullLabel": "Pull this poster off.",
+      "icon": {
+        "id": 42,
+        "documentId": "media-42",
+        "url": "/img/arrow-up-right.svg",
+        "alternativeText": "",
+        "width": 24,
+        "height": 24,
+        "mime": "image/svg+xml",
+        "name": "arrow-up-right.svg"
+      },
+      "posters": [
+        {
+          "paper": "teal",
+          "lines": [
+            "This page",
+            "ghosted",
+            "us."
+          ],
+          "foot": "Drag me off the wall"
+        },
+        {
+          "paper": "cream",
+          "lines": [
+            "Zero",
+            "reach.",
+            ""
+          ],
+          "foot": "Nobody planned this one"
+        },
+        {
+          "paper": "deep",
+          "lines": [
+            "Great idea.",
+            "Wrong",
+            "address."
+          ],
+          "foot": "Last one, promise"
+        }
+      ],
+      "exits": [
+        {
+          "href": "/work",
+          "label": "Our work"
+        },
+        {
+          "href": "/why",
+          "label": "Why Media Mastery"
+        },
+        {
+          "href": "/contact",
+          "label": "Let’s collaborate"
+        }
+      ]
+    }
+  ]
+}

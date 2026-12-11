@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_parts_not_found_links",
+  "info": {
+    "displayName": "Not Found Links"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "href": {
+      "type": "string"
+    }
+  }
+}

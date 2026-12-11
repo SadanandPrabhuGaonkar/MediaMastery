@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_blocks_project_body",
+  "info": {
+    "displayName": "Project Body"
+  },
+  "options": {},
+  "attributes": {
+    "navLabel": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "sector": {
+      "type": "string"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "logoAlt": {
+      "type": "string"
+    },
+    "ctaLabel": {
+      "type": "string"
+    },
+    "ctaHref": {
+      "type": "string"
+    },
+    "sections": {
+      "type": "component",
+      "component": "parts.project-body-sections",
+      "repeatable": true
+    }
+  }
+}

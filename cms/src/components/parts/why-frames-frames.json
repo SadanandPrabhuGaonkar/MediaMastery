@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_parts_why_frames_frames",
+  "info": {
+    "displayName": "Why Frames Frames"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "imageAlt": {
+      "type": "string"
+    },
+    "parallax": {
+      "type": "string"
+    },
+    "drift": {
+      "type": "integer"
+    },
+    "order": {
+      "type": "integer"
+    }
+  }
+}

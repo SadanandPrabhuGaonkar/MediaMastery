@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_site_footer_columns",
+  "info": {
+    "displayName": "Footer Columns"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "links": {
+      "type": "component",
+      "component": "site.footer-columns-links",
+      "repeatable": true
+    }
+  }
+}

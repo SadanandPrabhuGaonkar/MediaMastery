@@ -1,0 +1,232 @@
+{
+  "nav": {
+    "homeLabel": "Media Mastery, home",
+    "mainLabel": "Main",
+    "openLabel": "Open menu",
+    "closeLabel": "Close menu",
+    "links": [
+      {
+        "href": "/work",
+        "label": "Our work"
+      },
+      {
+        "href": "/services",
+        "label": "Services"
+      },
+      {
+        "href": "/why",
+        "label": "Why Media Mastery"
+      },
+      {
+        "href": "/contact",
+        "label": "Let’s collaborate"
+      }
+    ]
+  },
+  "footer": {
+    "homeLabel": "Media Mastery, home",
+    "columns": [
+      {
+        "title": "Agency",
+        "links": [
+          {
+            "href": "/work",
+            "label": "Our work"
+          },
+          {
+            "href": "/services",
+            "label": "Services"
+          },
+          {
+            "href": "/why",
+            "label": "Why Media Mastery"
+          }
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          {
+            "href": "/contact",
+            "label": "Let’s collaborate"
+          }
+        ]
+      }
+    ],
+    "followTitle": "Follow Us",
+    "social": [
+      {
+        "icon": "instagram",
+        "name": "Instagram",
+        "href": "https://www.instagram.com"
+      },
+      {
+        "icon": "linkedin",
+        "name": "LinkedIn",
+        "href": "https://www.linkedin.com"
+      },
+      {
+        "icon": "facebook",
+        "name": "Facebook",
+        "href": "https://www.facebook.com"
+      }
+    ],
+    "copyright": "© 2026 Media Mastery. All rights reserved",
+    "legal": [
+      {
+        "href": "/terms",
+        "label": "Terms & Conditions"
+      },
+      {
+        "href": "/privacy",
+        "label": "Privacy Policy"
+      }
+    ]
+  },
+  "brand": {
+    "wordmark": "MEDIA MASTERY"
+  },
+  "skipLink": "Skip to content",
+  "defaultSeo": {
+    "title": "Media Mastery — Creative power for ambitious brands",
+    "template": "%s — Media Mastery",
+    "description": "Video, strategy, and campaigns that drive real results, not just impressions."
+  },
+  "intro": {
+    "soundOn": "Turn sound on",
+    "soundOff": "Turn sound off",
+    "soundHint": "Tap for sound",
+    "skip": "Skip",
+    "posterNote": [
+      "Still paying for big promises and getting ordinary results?",
+      "It’s time for a change."
+    ],
+    "posters": [
+      {
+        "theme": "cream",
+        "set": "right",
+        "lines": [
+          "Tear up your",
+          "old agency."
+        ]
+      }
+    ]
+  },
+  "pageChange": {
+    "/": [
+      "Back to the",
+      "big picture."
+    ],
+    "/work": [
+      "Proof,",
+      "not promises."
+    ],
+    "/work/*": [
+      "Idea to",
+      "impact."
+    ],
+    "/why": [
+      "Attention is",
+      "earned."
+    ],
+    "/contact": [
+      "Let’s make",
+      "noise."
+    ],
+    "/privacy": [
+      "The fine",
+      "print."
+    ],
+    "/terms": [
+      "The fine",
+      "print."
+    ],
+    "/thank-you": [
+      "Message",
+      "received."
+    ],
+    "/services": [
+      "Everything,",
+      "one crew."
+    ]
+  },
+  "watcher": {
+    "lines": {
+      "idle": [
+        "Waiting for you",
+        "We’re all eyes",
+        "Don’t be shy",
+        "Psst… the form"
+      ],
+      "going": [
+        "{left} to go",
+        "Looking good",
+        "Keep going"
+      ],
+      "ready": [
+        "Ready. Send it!",
+        "Go on, press me",
+        "We can’t wait"
+      ],
+      "oops": [
+        "Oops, almost",
+        "So close!"
+      ],
+      "dozing": [
+        "Still here… zz",
+        "Five more minutes",
+        "Wake us up?"
+      ],
+      "name": [
+        "Hi there!",
+        "Nice to meet you"
+      ],
+      "brand": [
+        "Love it already",
+        "Great name"
+      ],
+      "email": [
+        "Where do we reply?",
+        "We’ll write back"
+      ],
+      "phone": [
+        "Digits, please",
+        "Ring ring"
+      ],
+      "message": [
+        "Tell us more…",
+        "Spill the tea",
+        "We love details"
+      ]
+    },
+    "greetName": "Hi, {name}!",
+    "greetBrand": "{name}? Nice.",
+    "hoverReady": "Send it now",
+    "hover": "Take me there",
+    "sendLabel": "Send the form",
+    "nextLabel": "Go to the next empty field"
+  },
+  "phoneField": {
+    "label": "Phone Number *",
+    "codeLabel": "Country code:",
+    "search": "Search country or code",
+    "searchLabel": "Search country",
+    "listLabel": "Country",
+    "empty": "No country matches that."
+  },
+  "gallery": {
+    "play": "Play",
+    "open": "Open",
+    "andMore": "{title}, and {count} more",
+    "previous": "Previous",
+    "more": "More",
+    "close": "Close",
+    "next": "Next",
+    "lightboxPrevious": "Previous"
+  },
+  "whatsapp": {
+    "number": "917020174564",
+    "message": "Hi Media Mastery, I’d like to talk about a project.",
+    "label": "Chat on WhatsApp"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_parts_legal_sections",
+  "info": {
+    "displayName": "Legal Sections"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "body": {
+      "type": "component",
+      "component": "parts.legal-sections-body",
+      "repeatable": true
+    }
+  }
+}

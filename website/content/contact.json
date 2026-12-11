@@ -1,0 +1,80 @@
+{
+  "id": 1,
+  "documentId": "contact",
+  "slug": "contact",
+  "seo": {
+    "title": "Let’s collaborate"
+  },
+  "blocks": [
+    {
+      "__component": "blocks.page-head",
+      "id": 18,
+      "title": "LET’S COLLABORATE",
+      "lead": "Tell us what you are building and where you want it to go."
+    },
+    {
+      "__component": "blocks.contact-form",
+      "id": 19,
+      "services": {
+        "$ref": "services"
+      },
+      "legend": "What do you need?",
+      "fields": {
+        "name": "Full Name *",
+        "brand": "Brand Name *",
+        "email": "Email *",
+        "message": "Tell us about it"
+      },
+      "errors": {
+        "name": "Please add your name.",
+        "brand": "Please add your brand name.",
+        "email": "Please add a valid email address.",
+        "phone": "Please add a phone number we can reach.",
+        "send": "Sorry, that didn’t send. Please try again in a moment."
+      },
+      "requiredNote": "Fields marked * are needed.",
+      "submitLabel": "Send it",
+      "preview": {
+        "opening": "Let’s make",
+        "fallbackBrand": "your brand",
+        "closing": "hard to miss.",
+        "emptyServices": "Your services here"
+      }
+    },
+    {
+      "__component": "blocks.contact-ways",
+      "id": 20,
+      "label": "Other ways to reach us",
+      "icon": {
+        "id": 42,
+        "documentId": "media-42",
+        "url": "/img/arrow-up-right.svg",
+        "alternativeText": "",
+        "width": 24,
+        "height": 24,
+        "mime": "image/svg+xml",
+        "name": "arrow-up-right.svg"
+      },
+      "ways": [
+        {
+          "label": "Write to us",
+          "value": "hello@mediamastery.in",
+          "href": "mailto:hello@mediamastery.in"
+        },
+        {
+          "label": "Call us",
+          "value": "+91 70201 74564",
+          "href": "tel:+917020174564"
+        },
+        {
+          "label": "Visit us",
+          "value": "Porvorim, Goa",
+          "note": "858/5, G1, Journalist Colony, Porvorim - 403521",
+          "href": "https://maps.app.goo.gl/xz5MtzevNsGwwx8UA"
+        }
+      ],
+      "mapLat": 15.511693,
+      "mapLng": 73.836607
+    }
+  ]
+}

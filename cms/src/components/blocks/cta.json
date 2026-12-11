@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_blocks_cta",
+  "info": {
+    "displayName": "Cta"
+  },
+  "options": {},
+  "attributes": {
+    "lines": {
+      "type": "text"
+    },
+    "inputPlaceholder": {
+      "type": "string"
+    },
+    "inputLabel": {
+      "type": "string"
+    },
+    "noteEmpty": {
+      "type": "string"
+    },
+    "noteFilled": {
+      "type": "string"
+    },
+    "buttonLabel": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_site_watcher_lines",
+  "info": {
+    "displayName": "Watcher Lines"
+  },
+  "options": {},
+  "attributes": {
+    "idle": {
+      "type": "text"
+    },
+    "going": {
+      "type": "text"
+    },
+    "ready": {
+      "type": "text"
+    },
+    "oops": {
+      "type": "text"
+    },
+    "dozing": {
+      "type": "text"
+    },
+    "name": {
+      "type": "text"
+    },
+    "brand": {
+      "type": "text"
+    },
+    "email": {
+      "type": "text"
+    },
+    "phone": {
+      "type": "text"
+    },
+    "message": {
+      "type": "text"
+    }
+  }
+}

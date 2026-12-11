@@ -1,0 +1,49 @@
+{
+  "collectionName": "components_blocks_not_found",
+  "info": {
+    "displayName": "Not Found"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "lead": {
+      "type": "string"
+    },
+    "links": {
+      "type": "component",
+      "component": "parts.not-found-links",
+      "repeatable": true
+    },
+    "bareTitle": {
+      "type": "string"
+    },
+    "restoreLabel": {
+      "type": "string"
+    },
+    "pullLabel": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "iconAlt": {
+      "type": "string"
+    },
+    "posters": {
+      "type": "component",
+      "component": "parts.not-found-posters",
+      "repeatable": true
+    },
+    "exits": {
+      "type": "component",
+      "component": "parts.not-found-exits",
+      "repeatable": true
+    }
+  }
+}

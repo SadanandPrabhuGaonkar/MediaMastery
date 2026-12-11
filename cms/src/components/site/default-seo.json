@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_site_default_seo",
+  "info": {
+    "displayName": "Default Seo"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "template": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    }
+  }
+}

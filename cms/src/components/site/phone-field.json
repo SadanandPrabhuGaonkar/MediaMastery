@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_site_phone_field",
+  "info": {
+    "displayName": "Phone Field"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "codeLabel": {
+      "type": "string"
+    },
+    "search": {
+      "type": "string"
+    },
+    "searchLabel": {
+      "type": "string"
+    },
+    "listLabel": {
+      "type": "string"
+    },
+    "empty": {
+      "type": "string"
+    }
+  }
+}

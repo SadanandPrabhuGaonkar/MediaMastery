@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_parts_project_head_breadcrumb",
+  "info": {
+    "displayName": "Project Head Breadcrumb"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "href": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,549 @@
+{
+  "services": [
+    {
+      "name": "Content Strategy",
+      "line": "What to say, who to say it to, and when.",
+      "image": {
+        "id": 1,
+        "documentId": "media-1",
+        "url": "/img/meeting.webp",
+        "alternativeText": "",
+        "width": 610,
+        "height": 412,
+        "mime": "image/webp",
+        "name": "meeting.webp"
+      },
+      "includes": [
+        "Audience research",
+        "Content calendar",
+        "Campaign planning"
+      ]
+    },
+    {
+      "name": "Production",
+      "line": "Shoots planned, filmed and finished by one crew.",
+      "image": {
+        "id": 2,
+        "documentId": "media-2",
+        "url": "/img/camera.webp",
+        "alternativeText": "",
+        "width": 1248,
+        "height": 832,
+        "mime": "image/webp",
+        "name": "camera.webp"
+      },
+      "includes": [
+        "Scripting",
+        "Photo and video shoots",
+        "Editing and grading"
+      ]
+    },
+    {
+      "name": "Motion Design",
+      "line": "Animation that explains and gets watched.",
+      "image": {
+        "id": 3,
+        "documentId": "media-3",
+        "url": "/img/motion-poster.webp",
+        "alternativeText": "",
+        "width": 500,
+        "height": 500,
+        "mime": "image/webp",
+        "name": "motion-poster.webp"
+      },
+      "video": {
+        "id": 4,
+        "documentId": "media-4",
+        "url": "/video/motion.mp4",
+        "alternativeText": "",
+        "width": 0,
+        "height": 0,
+        "mime": "video/mp4",
+        "name": "motion.mp4"
+      },
+      "includes": [
+        "Explainers",
+        "Animated logos",
+        "Social motion"
+      ]
+    },
+    {
+      "name": "Paid Ads",
+      "line": "Campaigns tuned to results, not impressions.",
+      "image": {
+        "id": 5,
+        "documentId": "media-5",
+        "url": "/img/runner.webp",
+        "alternativeText": "",
+        "width": 1248,
+        "height": 832,
+        "mime": "image/webp",
+        "name": "runner.webp"
+      },
+      "includes": [
+        "Search and social ads",
+        "Creative testing",
+        "Monthly reporting"
+      ]
+    },
+    {
+      "name": "Graphic Design",
+      "line": "Visuals people stop scrolling for.",
+      "image": {
+        "id": 6,
+        "documentId": "media-6",
+        "url": "/img/artistry.webp",
+        "alternativeText": "",
+        "width": 610,
+        "height": 412,
+        "mime": "image/webp",
+        "name": "artistry.webp"
+      },
+      "includes": [
+        "Social creatives",
+        "Print and outdoor",
+        "Presentations"
+      ]
+    },
+    {
+      "name": "Branding",
+      "line": "An identity that holds up everywhere.",
+      "image": {
+        "id": 7,
+        "documentId": "media-7",
+        "url": "/img/van.webp",
+        "alternativeText": "",
+        "width": 1880,
+        "height": 1058,
+        "mime": "image/webp",
+        "name": "van.webp"
+      },
+      "includes": [
+        "Logo and identity",
+        "Brand guidelines",
+        "Voice and messaging"
+      ]
+    },
+    {
+      "name": "Web Development",
+      "line": "Fast sites built to turn visits into enquiries.",
+      "image": {
+        "id": 8,
+        "documentId": "media-8",
+        "url": "/img/laptop.webp",
+        "alternativeText": "",
+        "width": 1600,
+        "height": 1068,
+        "mime": "image/webp",
+        "name": "laptop.webp"
+      },
+      "includes": [
+        "Websites",
+        "Landing pages",
+        "Care and updates"
+      ]
+    },
+    {
+      "name": "SEO",
+      "line": "Be found by the people already looking.",
+      "image": {
+        "id": 9,
+        "documentId": "media-9",
+        "url": "/img/creator.webp",
+        "alternativeText": "",
+        "width": 1600,
+        "height": 1066,
+        "mime": "image/webp",
+        "name": "creator.webp"
+      },
+      "includes": [
+        "Technical audit",
+        "Search content",
+        "Local listings"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "label": "Team Members",
+      "value": 25,
+      "from": 5,
+      "paper": "cream",
+      "poster": [
+        "people",
+        "on it."
+      ]
+    },
+    {
+      "label": "Projects Delivered",
+      "value": 150,
+      "from": 60,
+      "paper": "teal",
+      "poster": [
+        "projects",
+        "delivered."
+      ]
+    },
+    {
+      "label": "Years of Excellence",
+      "value": 2,
+      "from": 1,
+      "paper": "deep",
+      "poster": [
+        "years",
+        "at it."
+      ]
+    }
+  ],
+  "logos": [
+    {
+      "id": 10,
+      "documentId": "media-10",
+      "url": "/img/logo-2.webp",
+      "alternativeText": "",
+      "width": 316,
+      "height": 180,
+      "mime": "image/webp",
+      "name": "logo-2.webp"
+    },
+    {
+      "id": 11,
+      "documentId": "media-11",
+      "url": "/img/logo-3.webp",
+      "alternativeText": "",
+      "width": 134,
+      "height": 180,
+      "mime": "image/webp",
+      "name": "logo-3.webp"
+    },
+    {
+      "id": 12,
+      "documentId": "media-12",
+      "url": "/img/logo-4.webp",
+      "alternativeText": "",
+      "width": 228,
+      "height": 180,
+      "mime": "image/webp",
+      "name": "logo-4.webp"
+    },
+    {
+      "id": 13,
+      "documentId": "media-13",
+      "url": "/img/logo-5.webp",
+      "alternativeText": "",
+      "width": 320,
+      "height": 113,
+      "mime": "image/webp",
+      "name": "logo-5.webp"
+    },
+    {
+      "id": 14,
+      "documentId": "media-14",
+      "url": "/img/logo-6.webp",
+      "alternativeText": "",
+      "width": 320,
+      "height": 113,
+      "mime": "image/webp",
+      "name": "logo-6.webp"
+    },
+    {
+      "id": 15,
+      "documentId": "media-15",
+      "url": "/img/logo-7.webp",
+      "alternativeText": "",
+      "width": 147,
+      "height": 180,
+      "mime": "image/webp",
+      "name": "logo-7.webp"
+    },
+    {
+      "id": 16,
+      "documentId": "media-16",
+      "url": "/img/logo-8.webp",
+      "alternativeText": "",
+      "width": 278,
+      "height": 180,
+      "mime": "image/webp",
+      "name": "logo-8.webp"
+    },
+    {
+      "id": 17,
+      "documentId": "media-17",
+      "url": "/img/logo-9.webp",
+      "alternativeText": "",
+      "width": 152,
+      "height": 180,
+      "mime": "image/webp",
+      "name": "logo-9.webp"
+    },
+    {
+      "id": 18,
+      "documentId": "media-18",
+      "url": "/img/logo-10.webp",
+      "alternativeText": "",
+      "width": 166,
+      "height": 180,
+      "mime": "image/webp",
+      "name": "logo-10.webp"
+    },
+    {
+      "id": 19,
+      "documentId": "media-19",
+      "url": "/img/logo-11.webp",
+      "alternativeText": "",
+      "width": 167,
+      "height": 180,
+      "mime": "image/webp",
+      "name": "logo-11.webp"
+    },
+    {
+      "id": 20,
+      "documentId": "media-20",
+      "url": "/img/logo-12.webp",
+      "alternativeText": "",
+      "width": 320,
+      "height": 64,
+      "mime": "image/webp",
+      "name": "logo-12.webp"
+    },
+    {
+      "id": 21,
+      "documentId": "media-21",
+      "url": "/img/logo-13.webp",
+      "alternativeText": "",
+      "width": 320,
+      "height": 111,
+      "mime": "image/webp",
+      "name": "logo-13.webp"
+    },
+    {
+      "id": 22,
+      "documentId": "media-22",
+      "url": "/img/logo-14.webp",
+      "alternativeText": "",
+      "width": 320,
+      "height": 126,
+      "mime": "image/webp",
+      "name": "logo-14.webp"
+    },
+    {
+      "id": 23,
+      "documentId": "media-23",
+      "url": "/img/logo-15.webp",
+      "alternativeText": "",
+      "width": 153,
+      "height": 180,
+      "mime": "image/webp",
+      "name": "logo-15.webp"
+    },
+    {
+      "id": 24,
+      "documentId": "media-24",
+      "url": "/img/logo-16.webp",
+      "alternativeText": "",
+      "width": 320,
+      "height": 177,
+      "mime": "image/webp",
+      "name": "logo-16.webp"
+    },
+    {
+      "id": 25,
+      "documentId": "media-25",
+      "url": "/img/logo-17.webp",
+      "alternativeText": "",
+      "width": 320,
+      "height": 166,
+      "mime": "image/webp",
+      "name": "logo-17.webp"
+    },
+    {
+      "id": 26,
+      "documentId": "media-26",
+      "url": "/img/logo-18.webp",
+      "alternativeText": "",
+      "width": 166,
+      "height": 180,
+      "mime": "image/webp",
+      "name": "logo-18.webp"
+    },
+    {
+      "id": 27,
+      "documentId": "media-27",
+      "url": "/img/logo-19.webp",
+      "alternativeText": "",
+      "width": 169,
+      "height": 180,
+      "mime": "image/webp",
+      "name": "logo-19.webp"
+    },
+    {
+      "id": 28,
+      "documentId": "media-28",
+      "url": "/img/logo-20.webp",
+      "alternativeText": "",
+      "width": 320,
+      "height": 88,
+      "mime": "image/webp",
+      "name": "logo-20.webp"
+    },
+    {
+      "id": 29,
+      "documentId": "media-29",
+      "url": "/img/logo-21.webp",
+      "alternativeText": "",
+      "width": 163,
+      "height": 180,
+      "mime": "image/webp",
+      "name": "logo-21.webp"
+    }
+  ],
+  "works": [
+    {
+      "title": "Real Estate",
+      "text": "Interactive digital documentary showcase exploring architectural minimalism in urban spaces.",
+      "sector": "Real Estate",
+      "image": {
+        "id": 30,
+        "documentId": "media-30",
+        "url": "/img/building.webp",
+        "alternativeText": "",
+        "width": 1248,
+        "height": 832,
+        "mime": "image/webp",
+        "name": "building.webp"
+      },
+      "href": "/work/transforming-goa",
+      "services": [
+        "Production",
+        "Content Strategy"
+      ],
+      "hideTags": false
+    },
+    {
+      "title": "Health",
+      "text": "A premium cinematic brand launch campaign redefining elite high-performance running apparel.",
+      "sector": "Health",
+      "image": {
+        "id": 5,
+        "documentId": "media-5",
+        "url": "/img/runner.webp",
+        "alternativeText": "",
+        "width": 1248,
+        "height": 832,
+        "mime": "image/webp",
+        "name": "runner.webp"
+      },
+      "href": "/work/transforming-goa",
+      "services": [],
+      "hideTags": false
+    },
+    {
+      "title": "Social Media",
+      "text": "Marketing Strategies for Audio Technology",
+      "sector": "Social Media",
+      "image": {
+        "id": 2,
+        "documentId": "media-2",
+        "url": "/img/camera.webp",
+        "alternativeText": "",
+        "width": 1248,
+        "height": 832,
+        "mime": "image/webp",
+        "name": "camera.webp"
+      },
+      "href": "/work/transforming-goa",
+      "services": [],
+      "hideTags": false
+    },
+    {
+      "title": "Branding",
+      "text": "Urban Architecture Exploration",
+      "sector": "Branding",
+      "image": {
+        "id": 7,
+        "documentId": "media-7",
+        "url": "/img/van.webp",
+        "alternativeText": "",
+        "width": 1880,
+        "height": 1058,
+        "mime": "image/webp",
+        "name": "van.webp"
+      },
+      "href": "/work/transforming-goa",
+      "services": [],
+      "hideTags": false
+    },
+    {
+      "title": "Content Creation",
+      "text": "Smart City Development",
+      "sector": "Content Creation",
+      "image": {
+        "id": 9,
+        "documentId": "media-9",
+        "url": "/img/creator.webp",
+        "alternativeText": "",
+        "width": 1600,
+        "height": 1066,
+        "mime": "image/webp",
+        "name": "creator.webp"
+      },
+      "href": "/work/transforming-goa",
+      "services": [],
+      "hideTags": false
+    },
+    {
+      "title": "Content Creation",
+      "text": "Cultural Heritage and Landscape Artistry",
+      "sector": "Content Creation",
+      "image": {
+        "id": 6,
+        "documentId": "media-6",
+        "url": "/img/artistry.webp",
+        "alternativeText": "",
+        "width": 610,
+        "height": 412,
+        "mime": "image/webp",
+        "name": "artistry.webp"
+      },
+      "href": "/work/transforming-goa",
+      "services": [],
+      "hideTags": false
+    },
+    {
+      "title": "Web Development",
+      "text": "Indie Game Marketing Campaigns",
+      "sector": "Web Development",
+      "image": {
+        "id": 8,
+        "documentId": "media-8",
+        "url": "/img/laptop.webp",
+        "alternativeText": "",
+        "width": 1600,
+        "height": 1068,
+        "mime": "image/webp",
+        "name": "laptop.webp"
+      },
+      "href": "/work/transforming-goa",
+      "services": [],
+      "hideTags": false
+    },
+    {
+      "title": "Marketing",
+      "text": "Ethical Fashion Initiatives",
+      "sector": "Marketing",
+      "image": {
+        "id": 1,
+        "documentId": "media-1",
+        "url": "/img/meeting.webp",
+        "alternativeText": "",
+        "width": 610,
+        "height": 412,
+        "mime": "image/webp",
+        "name": "meeting.webp"
+      },
+      "href": "/work/transforming-goa",
+      "services": [],
+      "hideTags": false
+    }
+  ]
+}

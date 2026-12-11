@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_site_footer",
+  "info": {
+    "displayName": "Footer"
+  },
+  "options": {},
+  "attributes": {
+    "homeLabel": {
+      "type": "string"
+    },
+    "columns": {
+      "type": "component",
+      "component": "site.footer-columns",
+      "repeatable": true
+    },
+    "followTitle": {
+      "type": "string"
+    },
+    "social": {
+      "type": "component",
+      "component": "site.footer-social",
+      "repeatable": true
+    },
+    "copyright": {
+      "type": "string"
+    },
+    "legal": {
+      "type": "component",
+      "component": "site.footer-legal",
+      "repeatable": true
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "figures",
+  "info": {
+    "singularName": "figure",
+    "pluralName": "figures",
+    "displayName": "Figure"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "value": {
+      "type": "integer"
+    },
+    "from": {
+      "type": "integer"
+    },
+    "paper": {
+      "type": "string"
+    },
+    "poster": {
+      "type": "text"
+    }
+  }
+}

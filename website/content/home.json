@@ -1,0 +1,388 @@
+{
+  "id": 1,
+  "documentId": "home",
+  "slug": "home",
+  "seo": {},
+  "blocks": [
+    {
+      "__component": "blocks.hero",
+      "id": 1,
+      "image": {
+        "id": 31,
+        "documentId": "media-31",
+        "url": "/img/hero.webp",
+        "alternativeText": "A film crew shooting in a studio",
+        "width": 2560,
+        "height": 1440,
+        "mime": "image/webp",
+        "name": "hero.webp"
+      },
+      "video": null,
+      "titleLines": [
+        "Let’s make",
+        "your brand",
+        "impossible",
+        "to ignore."
+      ],
+      "accentFrom": 2,
+      "lead": "Strategic marketing. Bold creativity. Content that gets people talking.",
+      "previousLabel": "Previous",
+      "nextLabel": "Next",
+      "previousCaseLabel": "Previous case study",
+      "nextCaseLabel": "Next case study",
+      "cardLabelSuffix": "case study",
+      "works": [
+        {
+          "title": "Branding",
+          "text": "Urban Architecture Exploration",
+          "sector": "Branding",
+          "image": {
+            "id": 7,
+            "documentId": "media-7",
+            "url": "/img/van.webp",
+            "alternativeText": "",
+            "width": 1880,
+            "height": 1058,
+            "mime": "image/webp",
+            "name": "van.webp"
+          },
+          "href": "/work/transforming-goa",
+          "services": [],
+          "hideTags": false
+        },
+        {
+          "title": "Social Media",
+          "text": "Marketing Strategies for Audio Technology",
+          "sector": "Social Media",
+          "image": {
+            "id": 2,
+            "documentId": "media-2",
+            "url": "/img/camera.webp",
+            "alternativeText": "",
+            "width": 1248,
+            "height": 832,
+            "mime": "image/webp",
+            "name": "camera.webp"
+          },
+          "href": "/work/transforming-goa",
+          "services": [],
+          "hideTags": false
+        },
+        {
+          "title": "Health",
+          "text": "A premium cinematic brand launch campaign redefining elite high-performance running apparel.",
+          "sector": "Health",
+          "image": {
+            "id": 5,
+            "documentId": "media-5",
+            "url": "/img/runner.webp",
+            "alternativeText": "",
+            "width": 1248,
+            "height": 832,
+            "mime": "image/webp",
+            "name": "runner.webp"
+          },
+          "href": "/work/transforming-goa",
+          "services": [],
+          "hideTags": false
+        },
+        {
+          "title": "Real Estate",
+          "text": "Interactive digital documentary showcase exploring architectural minimalism in urban spaces.",
+          "sector": "Real Estate",
+          "image": {
+            "id": 30,
+            "documentId": "media-30",
+            "url": "/img/building.webp",
+            "alternativeText": "",
+            "width": 1248,
+            "height": 832,
+            "mime": "image/webp",
+            "name": "building.webp"
+          },
+          "href": "/work/transforming-goa",
+          "services": [
+            "Production",
+            "Content Strategy"
+          ],
+          "hideTags": false
+        }
+      ]
+    },
+    {
+      "__component": "blocks.figures",
+      "id": 2,
+      "title": [
+        [
+          "We create"
+        ],
+        [
+          {
+            "t": "stories that move"
+          }
+        ]
+      ],
+      "figures": {
+        "$ref": "figures"
+      }
+    },
+    {
+      "__component": "blocks.services",
+      "id": 3,
+      "anchor": "services",
+      "title": [
+        [
+          "Full-spectrum"
+        ],
+        [
+          {
+            "t": "creative execution"
+          }
+        ]
+      ],
+      "services": {
+        "$ref": "services"
+      },
+      "linkLabel": "See all services",
+      "linkHref": "/services"
+    },
+    {
+      "__component": "blocks.featured-work",
+      "id": 4,
+      "title": [
+        [
+          "Crafting high-impact"
+        ],
+        [
+          {
+            "t": "visual narratives."
+          }
+        ]
+      ],
+      "linkLabel": "View all projects",
+      "linkHref": "/work",
+      "works": [
+        {
+          "title": "Real Estate",
+          "text": "Interactive digital documentary showcase exploring architectural minimalism in urban spaces.",
+          "sector": "Real Estate",
+          "image": {
+            "id": 30,
+            "documentId": "media-30",
+            "url": "/img/building.webp",
+            "alternativeText": "",
+            "width": 1248,
+            "height": 832,
+            "mime": "image/webp",
+            "name": "building.webp"
+          },
+          "href": "/work/transforming-goa",
+          "services": [
+            "Production",
+            "Content Strategy"
+          ],
+          "hideTags": false
+        },
+        {
+          "title": "Health",
+          "text": "A premium cinematic brand launch campaign redefining elite high-performance running apparel.",
+          "sector": "Health",
+          "image": {
+            "id": 5,
+            "documentId": "media-5",
+            "url": "/img/runner.webp",
+            "alternativeText": "",
+            "width": 1248,
+            "height": 832,
+            "mime": "image/webp",
+            "name": "runner.webp"
+          },
+          "href": "/work/transforming-goa",
+          "services": [],
+          "hideTags": false
+        },
+        {
+          "title": "Social Media",
+          "text": "Marketing Strategies for Audio Technology",
+          "sector": "Social Media",
+          "image": {
+            "id": 2,
+            "documentId": "media-2",
+            "url": "/img/camera.webp",
+            "alternativeText": "",
+            "width": 1248,
+            "height": 832,
+            "mime": "image/webp",
+            "name": "camera.webp"
+          },
+          "href": "/work/transforming-goa",
+          "services": [],
+          "hideTags": false
+        },
+        {
+          "title": "Marketing",
+          "text": "Ethical Fashion Initiatives",
+          "sector": "Marketing",
+          "image": {
+            "id": 1,
+            "documentId": "media-1",
+            "url": "/img/meeting.webp",
+            "alternativeText": "",
+            "width": 610,
+            "height": 412,
+            "mime": "image/webp",
+            "name": "meeting.webp"
+          },
+          "href": "/work/transforming-goa",
+          "services": [],
+          "hideTags": false
+        }
+      ]
+    },
+    {
+      "__component": "blocks.showreel",
+      "id": 91,
+      "image": {
+        "id": 63,
+        "documentId": "media-63",
+        "url": "/img/crystal-poster.webp",
+        "alternativeText": "",
+        "width": 500,
+        "height": 500,
+        "mime": "image/webp",
+        "name": "crystal-poster.webp"
+      },
+      "video": {
+        "id": 64,
+        "documentId": "media-64",
+        "url": "/video/crystal.mp4",
+        "alternativeText": "",
+        "width": 0,
+        "height": 0,
+        "mime": "video/mp4",
+        "name": "crystal.mp4"
+      }
+    },
+    {
+      "__component": "blocks.partners",
+      "id": 5,
+      "title": [
+        [
+          "Partnering with"
+        ],
+        [
+          "ambitious"
+        ],
+        [
+          {
+            "t": "global leaders"
+          }
+        ]
+      ],
+      "logos": {
+        "$ref": "logos"
+      }
+    },
+    {
+      "__component": "blocks.testimonials",
+      "id": 92,
+      "title": [
+        [
+          "What our"
+        ],
+        [
+          {
+            "t": "clients say"
+          }
+        ]
+      ],
+      "quotes": [
+        {
+          "quote": "Sample quote one. This is where a client says what changed after working with Media Mastery.",
+          "name": "Client name",
+          "brand": "Brand one"
+        },
+        {
+          "quote": "Sample quote two. A line about the shoots, the ideas and how quickly the team moved.",
+          "name": "Client name",
+          "brand": "Brand two"
+        },
+        {
+          "quote": "Sample quote three. Something about the numbers, the enquiries or the people who noticed.",
+          "name": "Client name",
+          "brand": "Brand three"
+        }
+      ]
+    },
+    {
+      "__component": "blocks.poster-pull",
+      "id": 93,
+      "title": [
+        [
+          "Tear off"
+        ],
+        [
+          {
+            "t": "the ordinary"
+          }
+        ]
+      ],
+      "lead": "Pull the posters off. Keep going.",
+      "revealTitle": "Ready to be noticed?",
+      "restoreLabel": "Paste them back up",
+      "pullLabel": "Pull this poster off.",
+      "posters": [
+        {
+          "paper": "teal",
+          "lines": [
+            "Post",
+            "and",
+            "pray."
+          ],
+          "foot": "Drag me off the wall"
+        },
+        {
+          "paper": "cream",
+          "lines": [
+            "Same old",
+            "stock",
+            "photo."
+          ],
+          "foot": "Seen it before"
+        },
+        {
+          "paper": "deep",
+          "lines": [
+            "Boosted.",
+            "Still",
+            "ignored."
+          ],
+          "foot": "Last one"
+        }
+      ],
+      "links": [
+        {
+          "label": "Let’s collaborate",
+          "href": "/contact"
+        },
+        {
+          "label": "See our work",
+          "href": "/work"
+        }
+      ]
+    },
+    {
+      "__component": "blocks.cta",
+      "id": 6,
+      "lines": [
+        "Let’s create",
+        "something for"
+      ],
+      "inputPlaceholder": "your brand",
+      "inputLabel": "Type your brand name",
+      "noteEmpty": "Type your brand’s name to begin.",
+      "noteFilled": "Looks good up there.",
+      "buttonLabel": "Let’s talk"
+    }
+  ]
+}

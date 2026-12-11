@@ -1,0 +1,39 @@
+{
+  "id": 1,
+  "documentId": "thank-you",
+  "slug": "thank-you",
+  "seo": {
+    "title": "Thank you",
+    "noindex": true
+  },
+  "blocks": [
+    {
+      "__component": "blocks.thank-you",
+      "id": 37,
+      "title": [
+        [
+          "Thank"
+        ],
+        [
+          {
+            "t": "you!"
+          }
+        ]
+      ],
+      "lead": "Your message just spiked our engagement. We’ll be in touch.",
+      "links": [
+        {
+          "label": "See our work",
+          "href": "/work"
+        },
+        {
+          "label": "Back to home",
+          "href": "/"
+        }
+      ],
+      "fallbackBrand": "Your brand",
+      "onWall": "is on our wall.",
+      "stamp": "Received"
+    }
+  ]
+}

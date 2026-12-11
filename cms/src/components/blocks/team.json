@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_blocks_team",
+  "info": {
+    "displayName": "Team"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text"
+    },
+    "people": {
+      "type": "component",
+      "component": "parts.team-people",
+      "repeatable": true
+    }
+  }
+}

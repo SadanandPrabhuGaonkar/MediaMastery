@@ -1,0 +1,107 @@
+{
+  "id": 1,
+  "documentId": "terms",
+  "slug": "terms",
+  "seo": {
+    "title": "Terms & Conditions"
+  },
+  "blocks": [
+    {
+      "__component": "blocks.legal",
+      "id": 35,
+      "title": "Terms & Conditions",
+      "homeLabel": "Home",
+      "sections": [
+        {
+          "heading": "Terms of Website Use",
+          "body": [
+            {
+              "text": "Welcome to the Media Mastery website. These terms apply whenever you visit or use it. If you do not agree with them, please do not use the site."
+            }
+          ]
+        },
+        {
+          "heading": "Use of This Site",
+          "body": [
+            {
+              "text": "The content here is provided for general information about Media Mastery, our services and our work. It is not an offer or a quotation. Any project is covered by its own written agreement."
+            }
+          ]
+        },
+        {
+          "heading": "Ownership",
+          "body": [
+            {
+              "text": "The design, text and original material on this site belong to Media Mastery. Client names, logos and project imagery belong to their owners. None of it may be copied or reused without written permission."
+            }
+          ]
+        },
+        {
+          "heading": "Enquiries",
+          "body": [
+            {
+              "text": "Sending an enquiry does not create a contract or oblige either side to work together. Please do not send confidential material until we have agreed how it will be handled."
+            }
+          ]
+        },
+        {
+          "heading": "Links to Other Sites",
+          "body": [
+            {
+              "text": "Our pages may link to other websites. We do not control them and are not responsible for their content or practices."
+            }
+          ]
+        },
+        {
+          "heading": "Usage Restrictions",
+          "body": [
+            {
+              "text": "By using this website, you agree not to:"
+            },
+            {
+              "list": [
+                "Break any applicable law",
+                "Attempt to gain unauthorised access to the site or its systems",
+                "Upload or send harmful software",
+                "Interfere with how the site works or overload it"
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Liability",
+          "body": [
+            {
+              "text": "We work to keep the site accurate and available, but we do not guarantee either. To the extent the law allows, we are not liable for loss arising from use of the site."
+            }
+          ]
+        },
+        {
+          "heading": "General Provisions",
+          "body": [
+            {
+              "text": "We may update these terms at any time. Continued use of the site after a change means you accept it."
+            },
+            {
+              "text": "Questions about these terms can be sent to hello@mediamastery.in."
+            }
+          ]
+        }
+      ],
+      "note": "Draft wording, to be reviewed before the site goes live. © Copyright 2026 Media Mastery. All rights reserved."
+    },
+    {
+      "__component": "blocks.cta",
+      "id": 36,
+      "lines": [
+        "Let’s create",
+        "something for"
+      ],
+      "inputPlaceholder": "your brand",
+      "inputLabel": "Type your brand name",
+      "noteEmpty": "Type your brand’s name to begin.",
+      "noteFilled": "Looks good up there.",
+      "buttonLabel": "Let’s talk"
+    }
+  ]
+}

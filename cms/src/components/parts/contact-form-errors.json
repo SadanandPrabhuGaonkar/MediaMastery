@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_parts_contact_form_errors",
+  "info": {
+    "displayName": "Contact Form Errors"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "brand": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "send": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": 1,
+  "documentId": "work",
+  "slug": "work",
+  "seo": {
+    "title": "Our work"
+  },
+  "blocks": [
+    {
+      "__component": "blocks.page-head",
+      "id": 7,
+      "title": "OUR WORK",
+      "lead": "Campaigns, films and brand work for ambitious businesses."
+    },
+    {
+      "__component": "blocks.work-list",
+      "id": 8,
+      "works": {
+        "$ref": "works"
+      },
+      "allLabel": "All",
+      "sectorLabel": "Sector",
+      "emptyText": "No project matches that.",
+      "resetLabel": "Show all projects",
+      "searchPlaceholder": "Search projects",
+      "searchLabel": "Search project"
+    },
+    {
+      "__component": "blocks.cta",
+      "id": 9,
+      "lines": [
+        "Let’s create",
+        "something for"
+      ],
+      "inputPlaceholder": "your brand",
+      "inputLabel": "Type your brand name",
+      "noteEmpty": "Type your brand’s name to begin.",
+      "noteFilled": "Looks good up there.",
+      "buttonLabel": "Let’s talk"
+    }
+  ]
+}

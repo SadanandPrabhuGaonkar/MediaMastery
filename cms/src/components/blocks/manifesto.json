@@ -1,0 +1,12 @@
+{
+  "collectionName": "components_blocks_manifesto",
+  "info": {
+    "displayName": "Manifesto"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text"
+    }
+  }
+}
