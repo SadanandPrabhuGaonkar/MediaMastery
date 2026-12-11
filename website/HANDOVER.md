@@ -58,9 +58,9 @@ Everything runs on free plans, under **hello@mediamastery.in** (sign in with Goo
 
 | Part | Service | Address | Notes |
 |---|---|---|---|
-| Code | GitHub | `github.com/SadanandPrabhuGaonkar/MediaMastery` | `website/` and `cms/` folders |
-| Website | Vercel | team **Media Mastery** | Rebuilds itself on every push to `main` |
-| Admin (Strapi 5) | Render | service **media-mastery-cms**, Singapore, free | Sleeps after 15 min idle, wakes on the next visit |
+| Code | GitHub | `github.com/sarmadstudio/media-mastery` (private, deploys from here); copy at `github.com/SadanandPrabhuGaonkar/MediaMastery` | `website/` and `cms/` folders |
+| Website | Vercel | team **Media Mastery**, project **media-mastery**, live at `https://media-mastery-sage.vercel.app` until the domain is connected | Rebuilds itself on every push to `main` |
+| Admin (Strapi 5) | Render | service **media-mastery-cms** (`https://media-mastery-cms.onrender.com/admin`), Singapore, free | Sleeps after 15 min idle, wakes on the next visit |
 | Database | Neon | project **media-mastery-cms**, Singapore, free | Postgres, 0.5 GB |
 | Pictures and videos | Cloudinary | cloud **gkh1cfp0**, free | Folder `media-mastery` |
 | Contact-form email | Resend | domain **mediamastery.in** (verified) | Sends from hello@, 3,000 emails a month free |
