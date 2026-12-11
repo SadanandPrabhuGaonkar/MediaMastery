@@ -14,3 +14,7 @@ public/uploads/*
 !public/uploads/.gitkeep
 *.log
 .DS_Store
+
+# the built admin panel is committed (see render.yaml)
+!dist/
+!dist/build/
