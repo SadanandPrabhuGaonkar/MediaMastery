@@ -83,7 +83,8 @@ Without `STRAPI_URL` the website falls back to the content files in `website/con
 
 ### How a content change reaches the site
 Edit in Strapi → Publish → the website asks Strapi for fresh content about once a minute → visitors see it.
-Code changes: push to `main` on GitHub → Vercel rebuilds the website (about 2 minutes). The admin on Render redeploys from Render → **Manual Deploy** (it is connected as a public repo, so it does not redeploy by itself).
+Code changes: push to `main` on GitHub → Vercel rebuilds the website (about 2 minutes). The admin on Render redeploys from Render → **Manual Deploy → Deploy latest commit**.
+**Changing the admin's code (cms/):** run `npm run build` in `cms/` on your computer and commit `cms/dist` with the change. Render's free machine only installs and starts; it has too little memory to build the admin panel itself.
 
 ### Backups (no automatic backups on the free plans)
 Once a month, or before big changes, on a computer with this repo:
